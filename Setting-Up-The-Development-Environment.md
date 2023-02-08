@@ -64,6 +64,8 @@ On load of **any** new asset, you will run into the client requesting these from
 
 **Each time you are done with the server, and wish to close it, please run the `shutdown` command, so your progress gets saved to the disk.**
 
+## Fixing the original game
+
 ### Setting up advanced logging
 
 If the game encounters a crash, it will fire a log to the original servers. As such, you'll have to manually edit these to send them to your server. The strings are in Configuration.WebsiteRootUrl, DebugToolsManager.LogError and DebugToolsManager.LogFatalError, as shown below, using a program like [DNSpy](https://github.com/dnSpy/dnSpy). These are found in the `game/[GAME]_Data/Managed/Assembly-CSharp.dll` file.
@@ -81,3 +83,10 @@ You can then save the DLL file back to the same place it was originally.
 Use [DNSpy](https://github.com/dnSpy/dnSpy), like shown above, to replace the following fields shown in pink with "localhost".
 
 ![image](https://user-images.githubusercontent.com/51069105/217652384-2a7ea36b-2e39-48b0-af50-089a3057cff4.png)
+
+## How to update the project in Visual Studio
+
+- Go into the "Git Changes" tab.
+- Press the "pull" button.
+
+![image](https://user-images.githubusercontent.com/51069105/217653001-659cdd96-79b1-455f-a939-d249d86992b8.png)
