@@ -40,24 +40,36 @@ After building the server through the green "Init" button at the top of Visual S
 
 * User data for your default login, including a chosen `username`, `password`, `gender` and `date of birth`. This is saved locally in `Saves/account.json` and `Saves\userinfo.json`.
 
-* Whether you wish to enable protcols that are handled and would otherwise fill the console, including `ss` (sync), `Pp` (ping), `ku` (clock). Generally press 'N' unless you are dealing directly with them. You can add/remove these manually using the `IgnoreProtocolType` array in `Configs\InternalServerConfig.json`.
+* Whether you wish to enable protocols that are handled and would otherwise fill the console, including `ss` (sync), `Pp` (ping), `ku` (clock). Generally, press 'N' unless you are dealing directly with them. You can add/remove these manually using the `IgnoreProtocolType` array in `Configs\InternalServerConfig.json`.
 
 * The location of the game's settings.txt file. Generally located in its root directory, though < 2014 may be stored in the `launcher` directory.
 
-* The location of the cached assetbundles. There will be a root `__info` file at the head of your stored cache. If you are using multiple caches, you can combine them by creating a blank `__info` file with **no file extension** in a parent directory containing these.
+* The location of the cached asset bundles. There will be a root `__info` file at the head of your stored cache. If you are using multiple caches, you can combine them by creating a blank `__info` file with **no file extension** in a parent directory containing these.
 
 * Whether the cache should flush on server start. You should press `N` here if you have not run the game before on this computer. If you have used the original game, you should save these caches down - these are what you should use as your stored cache beforementioned, dragged out of this temporary folder. If you have used MQReawakened before, you should not save these, as the purpose of this is to delete the files the server has created itself. This root `__info` file, if it exists, should be stored in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. This folder should NOT be your stored cache folder shown above.
 
     * If you choose this option, you should enable flushing on each start of the server, in the next prompt. It will be slower, but ensure that any bugs with asset bundle loading will be able to be fixed.
 
-The server will then detect all the cached assets you have provided and compile a dictionary of them. This commonly takes ~20 minutes, and so sit back and have a coffee!
+The server will then detect all the cached assets you have provided and compile a dictionary of them. This commonly takes ~20 minutes, so sit back and have a coffee!
 
 ### Running the game
 
 Once you have completed this stage, you can log in using the username and password you have prior specified. It is recommended to choose to remember your username and password in the launcher for easier use.
 
-The current asset bundle loading system **does not work**, and so on running the game it will crash. Before this, you should see a bunch of messages in light blue, of the client attempting to download these assets. When you stop seeing these blue messages, and it all turns to a purple, close the game. Then, with the game closed, run the `replaceCaches` command.
+The current asset bundle loading system **does not work**, and so on running the game it will crash. Before this, you should see a bunch of messages in light blue, of the client attempting to download these assets. When you stop seeing these blue messages, and it all turns purple, close the game. Then, with the game closed, run the `replaceCaches` command.
 
-* If this is your first time running `replaceCaches`, you will need to locate the __info file for the caches the game, if not specified in the "Flush Caches" section above. This file is located in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. Please note: do NOT select your stored assets that you used to generate the asset dictionary.
+* If this is your first time running `replaceCaches`, you will need to locate the __info file for the caches the game, if not specified in the "Flush Caches" section above. This file is located in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. Please note: do NOT select the stored assets that you used to generate the asset dictionary.
 
 On load of **any** new asset, you will run into the client requesting these from the server. Such, every time you start to see these messages related to loading in bundled files pop up, followed by a subsequent crash of the client, you must repeat the `replaceCaches` process described above.
+
+### Setting up advanced logging
+
+If the game encounters a crash, it will fire a log to the original servers. As such, you'll have to manually edit these to send them to your server. The strings are in Configuration.WebsiteRootUrl, DebugToolsManager.LogError and DebugToolsManager.LogFatalError, as shown below, using a program like [DNSpy](https://github.com/dnSpy/dnSpy). These are found in the `game/[GAME]_Data/Managed/Assembly_CSharp.dll` file.
+
+![image](https://user-images.githubusercontent.com/51069105/217650265-f82b1314-ce93-4939-a1f0-2ce5b88218e1.png)
+![image](https://user-images.githubusercontent.com/51069105/217650318-06deed93-cdfa-40a3-a456-d0a126d46bc2.png)
+![image](https://user-images.githubusercontent.com/51069105/217650357-1adf4a91-7d5e-4a68-8a4b-4f61066290ba.png)
+
+Simply, Configuration.WebsiteRootUrl must be set to use localhost and the URLs for DebugToolsManager.LogError and DebugToolsManager.LogFatalError must not have a `/` before them.
+
+You can them save the DLL file back to the same place it was originally.
