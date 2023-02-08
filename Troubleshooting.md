@@ -1,0 +1,17 @@
+## How to report errors
+
+Please send any/all necessary log files in `MQReawaken\Init\bin\Debug\Logs` if you are building from the source. This can be done through a ZIP file. Else, if you're using a standalone build, it will simply just be in the `Logs` folder. Please also send the output log of the game in `game/[GAME]_Data/output_log.txt`.
+
+## How to clean the project
+
+All the files stored for the local build of the project can be found in `MQReawaken\Init\bin` (view this in your File Explorer, as it won't show up in Visual Studio). Please delete this folder, if you ever run into issues, as it will rebuild everything.
+
+## Fixing dependency errors
+
+If you have any issues regarding dependencies, make sure you have added them ALL into your `MQReawakened/Dependencies` folder, as detailed [here](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment). If that doesn't work, find which project is throwing the errors, and then remove the related dependencies, by going into its "Dependencies" folder, right-clicking the DLLs causing the issue, and pressing "delete". Then press `Add Project Reference`, `Browse`, and re-add the dependencies you had removed. Make sure first that you use the dependencies from the 2014 version, as there can be idiosyncrasies between clients' code. An example of this process, and what your assemblies should look like, are posted below
+
+![image](https://user-images.githubusercontent.com/51069105/217651738-e2436032-d6c3-4d30-b4e5-795774645406.png)
+![image](https://user-images.githubusercontent.com/51069105/217651768-982cddfd-0e01-485a-9d0c-30af86758498.png)
+![image](https://user-images.githubusercontent.com/51069105/217651796-272f577b-0537-4ec4-95b8-b099d0f23642.png)
+![image](https://user-images.githubusercontent.com/51069105/217651842-0f5b1905-1676-4d1e-bb59-1ed7b017ce48.png)
+![image](https://user-images.githubusercontent.com/51069105/217651878-7f3bb4ef-6901-421b-b3d1-2e8cd85a8c17.png)
