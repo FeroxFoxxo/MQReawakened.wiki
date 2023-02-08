@@ -38,7 +38,7 @@ public class XXX : IService
 // Injection via properties (ONLY WORKS FOR ENTITIES AND PROTOCOLS)
 public class XXX : ExternalProtocol
 {
-	public YYY _yyy { get; set; }
+	public YYY Yyy { get; set; }
 }
 ```
 
