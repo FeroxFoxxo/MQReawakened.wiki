@@ -1,0 +1,63 @@
+## Dependencies
+
+Make sure you have the following dependencies downloaded:
+
+* Visual Studio 2022 Community [found here](https://visualstudio.microsoft.com/)
+
+    * .NET Desktop Development checked in the Workloads tab.
+
+    * ASP.Net and Web Development checked in the Workloads tab.
+
+    * .NET 7.0 Runtime checked in the Individual Components tab.
+
+* Game & Launcher Executables
+
+    * Any version greater than 2014 is currently supported.
+
+    * If you do not have this, there is a version that has been preserved on the [Web Archive](https://tiny.one/MQRGame).
+
+* Cached Asset Bundles
+
+    * Located in `AppData\LocalLow\Unity\WebPlayer\Cache`.
+
+    * If you do not have this, there is a version that has been preserved on the [Web Archive](https://tiny.one/MQRCache).
+
+NB: The Internet Archive is a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Please see [here](https://archive.org/about/) for more information.
+
+## Running The Server
+
+### Cloning the repository
+
+To clone the MQReawakened repository, please click `Clone a Repository` inside Visual Studio in the Welcome screen, setting the repository to be a GitHub repository with the URL of `https://github.com/FeroxFoxxo/MQReawakened`. Click `Open` and it should clone the repository.
+
+### Importing the game source code into MQReawakened
+
+To import the DLLs, containing the code for the original game, into MQReawakened, copy all the files in `game/[GAME]_Data/Managed` into `MQReawaken/Server.Reawakened/Dependencies`. If this directory does not exist, create it.
+
+### First time building
+
+After building the server through the green "Init" button at the top of Visual Studio, the server will prompt you with the following. All files shown are in the `MQReawaken\Init\bin\Debug` directory, as this is the default build output.
+
+* User data for your default login, including a chosen `username`, `password`, `gender` and `date of birth`. This is saved locally in `Saves/account.json` and `Saves\userinfo.json`.
+
+* Whether you wish to enable protcols that are handled and would otherwise fill the console, including `ss` (sync), `Pp` (ping), `ku` (clock). Generally press 'N' unless you are dealing directly with them. You can add/remove these manually using the `IgnoreProtocolType` array in `Configs\InternalServerConfig.json`.
+
+* The location of the game's settings.txt file. Generally located in its root directory, though < 2014 may be stored in the `launcher` directory.
+
+* The location of the cached assetbundles. There will be a root `__info` file at the head of your stored cache. If you are using multiple caches, you can combine them by creating a blank `__info` file with **no file extension** in a parent directory containing these.
+
+* Whether the cache should flush on server start. You should press `N` here if you have not run the game before on this computer. If you have used the original game, you should save these caches down - these are what you should use as your stored cache beforementioned, dragged out of this temporary folder. If you have used MQReawakened before, you should not save these, as the purpose of this is to delete the files the server has created itself. This root `__info` file, if it exists, should be stored in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. This folder should NOT be your stored cache folder shown above.
+
+    * If you choose this option, you should enable flushing on each start of the server, in the next prompt. It will be slower, but ensure that any bugs with asset bundle loading will be able to be fixed.
+
+The server will then detect all the cached assets you have provided and compile a dictionary of them. This commonly takes ~20 minutes, and so sit back and have a coffee!
+
+### Running the game
+
+Once you have completed this stage, you can log in using the username and password you have prior specified. It is recommended to choose to remember your username and password in the launcher for easier use.
+
+The current asset bundle loading system **does not work**, and so on running the game it will crash. Before this, you should see a bunch of messages in light blue, of the client attempting to download these assets. When you stop seeing these blue messages, and it all turns to a purple, close the game. Then, with the game closed, run the `replaceCaches` command.
+
+* If this is your first time running `replaceCaches`, you will need to locate the __info file for the caches the game, if not specified in the "Flush Caches" section above. This file is located in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. Please note: do NOT select your stored assets that you used to generate the asset dictionary.
+
+On load of **any** new asset, you will run into the client requesting these from the server. Such, every time you start to see these messages related to loading in bundled files pop up, followed by a subsequent crash of the client, you must repeat the `replaceCaches` process described above.
