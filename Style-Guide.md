@@ -7,4 +7,3 @@ As a general rule, follow the coding style already set in the file you are editi
 #### Recommended Reads
 
 * [Official Microsoft Documentation](https://docs.microsoft.com)
-* [Sandcastle User Manual](https://ewsoftware.github.io/XMLCommentsGuide/html/4268757F-CE8D-4E6D-8502-4F7F2E22DDA3.htm)
