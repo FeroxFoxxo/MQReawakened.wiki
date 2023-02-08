@@ -1,6 +1,6 @@
 # Introduction
 
-MQReawakened is bundled with a very barebones Dependency Injection service. It is recommended that you use DI when writing your modules.
+MQReawakened is bundled with a very barebones dependency injection service. It is recommended that you use DI when writing your modules.
 
 In the constructor of your code, any parameters will be filled in by the global IServiceProvider.
 
