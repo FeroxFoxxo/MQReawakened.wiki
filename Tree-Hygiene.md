@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 This page covers how to land a PR and other aspects of writing code for MQReawakened other than the actual writing of the code. For guidance on documenting and formatting your code, see the [style guide](https://github.com/FeroxFoxxo/MQReawakened/wiki/Style-Guide) document.
 
