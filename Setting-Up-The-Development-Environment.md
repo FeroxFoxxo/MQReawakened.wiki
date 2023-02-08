@@ -82,7 +82,7 @@ You can then save the DLL file back to the same place it was originally.
 
 Use [DNSpy](https://github.com/dnSpy/dnSpy), like shown above, to replace the following fields shown in pink with "localhost".
 
-![image](https://user-images.githubusercontent.com/51069105/217652384-2a7ea36b-2e39-48b0-af50-089a3057cff4.png)
+![image](https://user-images.githubusercontent.com/51069105/217656002-f1d7f8e4-8ddb-4a0b-8c04-2ff7080b2714.png)
 
 ## How to update the project in Visual Studio
 
