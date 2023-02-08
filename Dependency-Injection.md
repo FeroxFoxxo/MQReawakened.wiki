@@ -14,7 +14,7 @@ The following cases will be injected through the service provider, as they are l
 
 - If it implements `IService`.
 - If it implements `IConfig`.
-- If it extends `IEventSink`.
+- If it implements `IEventSink`.
 - If it implements `IBundledXml`.
 - If it extends `ThriftHandler`.
 - If it extends `Module`.
