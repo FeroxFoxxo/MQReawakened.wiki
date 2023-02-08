@@ -8,7 +8,7 @@ Before you create a pull request, make sure you have followed the [style](https:
 
 Once everything is sorted and up to standards, it is time to **create the pull request** and send it in for approval. You must have created an **independent branch** with every commit regarding the feature you are planning to add.
 
-The first step is to push the local branch to the remote. You should fork the Dexter repository into one of your own and push your local branch to this repository. To do so, follow the steps listed below:
+The first step is to push the local branch to the remote. You should fork the repository into one of your own and push your local branch to this repository. To do so, follow the steps listed below:
 1. Visit [the main project page](https://github.com/FeroxFoxxo/MQReawakened) and click on the "fork" button on the top right of the screen.
 2. Add your newly created repository as a remote via git (either directly or through a git extension on a third-party program).
 3. Push your branch to this repository and give it a name that describes, at a glance, the feature you are adding.
