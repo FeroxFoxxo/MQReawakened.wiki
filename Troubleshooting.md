@@ -14,4 +14,3 @@ If you have any issues regarding dependencies, make sure you have added them ALL
 ![image](https://user-images.githubusercontent.com/51069105/217651768-982cddfd-0e01-485a-9d0c-30af86758498.png)
 ![image](https://user-images.githubusercontent.com/51069105/217651796-272f577b-0537-4ec4-95b8-b099d0f23642.png)
 ![image](https://user-images.githubusercontent.com/51069105/217651842-0f5b1905-1676-4d1e-bb59-1ed7b017ce48.png)
-![image](https://user-images.githubusercontent.com/51069105/217651878-7f3bb4ef-6901-421b-b3d1-2e8cd85a8c17.png)
