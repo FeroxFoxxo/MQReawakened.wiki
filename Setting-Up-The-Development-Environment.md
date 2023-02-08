@@ -62,9 +62,11 @@ The current asset bundle loading system **does not work**, and so on running the
 
 On load of **any** new asset, you will run into the client requesting these from the server. Such, every time you start to see these messages related to loading in bundled files pop up, followed by a subsequent crash of the client, you must repeat the `replaceCaches` process described above.
 
+**Each time you are done with the server, and wish to close it, please run the `shutdown` command, so your progress gets saved to the disk.**
+
 ### Setting up advanced logging
 
-If the game encounters a crash, it will fire a log to the original servers. As such, you'll have to manually edit these to send them to your server. The strings are in Configuration.WebsiteRootUrl, DebugToolsManager.LogError and DebugToolsManager.LogFatalError, as shown below, using a program like [DNSpy](https://github.com/dnSpy/dnSpy). These are found in the `game/[GAME]_Data/Managed/Assembly_CSharp.dll` file.
+If the game encounters a crash, it will fire a log to the original servers. As such, you'll have to manually edit these to send them to your server. The strings are in Configuration.WebsiteRootUrl, DebugToolsManager.LogError and DebugToolsManager.LogFatalError, as shown below, using a program like [DNSpy](https://github.com/dnSpy/dnSpy). These are found in the `game/[GAME]_Data/Managed/Assembly-CSharp.dll` file.
 
 ![image](https://user-images.githubusercontent.com/51069105/217650265-f82b1314-ce93-4939-a1f0-2ce5b88218e1.png)
 ![image](https://user-images.githubusercontent.com/51069105/217650318-06deed93-cdfa-40a3-a456-d0a126d46bc2.png)
@@ -72,4 +74,10 @@ If the game encounters a crash, it will fire a log to the original servers. As s
 
 Simply, Configuration.WebsiteRootUrl must be set to use localhost and the URLs for DebugToolsManager.LogError and DebugToolsManager.LogFatalError must not have a `/` before them.
 
-You can them save the DLL file back to the same place it was originally.
+You can then save the DLL file back to the same place it was originally.
+
+### Setting up Omniture tracking
+
+Use [DNSpy](https://github.com/dnSpy/dnSpy), like shown above, to replace the following fields shown in pink with "localhost".
+
+![image](https://user-images.githubusercontent.com/51069105/217652384-2a7ea36b-2e39-48b0-af50-089a3057cff4.png)
