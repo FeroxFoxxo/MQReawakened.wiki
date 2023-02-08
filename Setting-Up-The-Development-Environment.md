@@ -70,9 +70,9 @@ On load of **any** new asset, you will run into the client requesting these from
 
 If the game encounters a crash, it will fire a log to the original servers. As such, you'll have to manually edit these to send them to your server. The strings are in Configuration.WebsiteRootUrl, DebugToolsManager.LogError and DebugToolsManager.LogFatalError, as shown below, using a program like [DNSpy](https://github.com/dnSpy/dnSpy). These are found in the `game/[GAME]_Data/Managed/Assembly-CSharp.dll` file.
 
-![image](https://user-images.githubusercontent.com/51069105/217650265-f82b1314-ce93-4939-a1f0-2ce5b88218e1.png)
-![image](https://user-images.githubusercontent.com/51069105/217650318-06deed93-cdfa-40a3-a456-d0a126d46bc2.png)
-![image](https://user-images.githubusercontent.com/51069105/217650357-1adf4a91-7d5e-4a68-8a4b-4f61066290ba.png)
+![image](https://user-images.githubusercontent.com/51069105/217656477-bab38d69-b2cd-4120-bb06-d8615dff64f7.png)
+![image](https://user-images.githubusercontent.com/51069105/217656747-daaf638b-499b-41d0-a344-bf2c6e88d120.png)
+![image](https://user-images.githubusercontent.com/51069105/217656979-b9a3faa8-3a9e-4d74-ad0f-60f0fcc71108.png)
 
 Simply, Configuration.WebsiteRootUrl must be set to use localhost and the URLs for DebugToolsManager.LogError and DebugToolsManager.LogFatalError must not have a `/` before them.
 
