@@ -10,7 +10,7 @@ Any publicly settable properties will also be filled in the same manner, if the 
 
 The Init project is the entrance of the program. It is where all modules are created and injected into all of their respective classes, and where the server starts up.
 
-The following classes can be injected, as they are loaded up through reflection. These are commonly injected in the `Server`, `Reawakened`, and `AssetBundles` module classes, through the `AddServices` overridden method. Others not listed are added on an individual basis, and are directly specified in their relateed module.
+The following classes can be injected, as they are loaded up through reflection. These are commonly injected in the `Server`, `Reawakened`, and `AssetBundles` module classes, through the `AddServices` overridden method. Others not listed are added on an individual basis, and are directly specified in their related module.
 
 - If it implements `IService`.
 - If it implements `IConfig`.
