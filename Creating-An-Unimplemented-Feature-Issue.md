@@ -34,4 +34,4 @@ When creating your issue, it should title with `ENTITY: [ENTITY TYPE] - [SYNC PR
 
 For example, in the message above, `TriggerCoopArenaSwitchController` is the `ENTITY TYPE`, and `Trigger` is the `SYNC PROTOCOL TYPE`.\
 
-You should be creating an issue for each entity type.
+You should be creating an issue for each entity type. If there are multiple, include the most relevant.
