@@ -32,4 +32,6 @@ For example, I may put the shortened URL as Chat/.../PhraseCheck, as it gives en
 
 When creating your issue, it should title with `ENTITY: [ENTITY TYPE] - [SYNC PROTOCOL TYPE]`. In the description of the issue, you should attach a screenshot of the entity request (like shown above, including the blue TRACE message after it), followed by a brief description of what you did to invoke this.
 
-For example, in the message above, `TriggerCoopArenaSwitchController` is the `ENTITY TYPE`, and `Trigger` is the `SYNC PROTOCOL TYPE`.
+For example, in the message above, `TriggerCoopArenaSwitchController` is the `ENTITY TYPE`, and `Trigger` is the `SYNC PROTOCOL TYPE`.\
+
+You should be creating an issue for each entity type.
