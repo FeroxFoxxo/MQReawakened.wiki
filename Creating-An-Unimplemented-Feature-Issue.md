@@ -6,7 +6,7 @@ All of these are generally printed in yellow on the console.
 
 ### Protocols
 
-#### These are sent from the `MessagePump` via the `NetworkLogger`, and look as follows:
+#### These are sent from the `MessagePump` via the `NetworkLogger`, and looks as follows:
 
 ![image](https://user-images.githubusercontent.com/51069105/217858220-06a9363f-ca50-4b23-9af7-a8532c9244d2.png)
 
@@ -16,8 +16,7 @@ With this, the protocol name is `dg`, as follows after `Unhandled packet`.
 
 ### Web Requests
 
-#### These are sent from the RequestLogger, and will begin with `404`, as well as the URL it is trying to connect to.
-
+#### These are sent from the RequestLogger, and will begin with `404`, as well as the URL it is trying to connect to, and looks as follows:
 ![image](https://user-images.githubusercontent.com/51069105/217859266-6ff0d79c-2a05-4087-a537-66efdb2e432e.png)
 
 When creating your issue, it should title with `WEB: [SHORTENED WEB URL] - [WHAT YOU THINK THE WEB REQUEST DOES]`. In the description of the issue, you should attach a screenshot of the web request (like shown above, including the purple TRACE message before it), followed by a brief description of what you did to invoke this. The shortened URL should include the first 1-2 components, followed by ..., and the last component of the URL.
@@ -26,7 +25,7 @@ For example, I may put the shortened URL as Chat/.../PhraseCheck, as it gives en
 
 ### Entities
 
-#### These are sent from `State`, and will begin with `Unhandled '[EVENT]' Sync Event For X`.
+#### These are sent from `State`, and will begin with `Unhandled '[EVENT]' Sync Event For X`, and looks as follows:
 
 ![image](https://user-images.githubusercontent.com/51069105/217863107-fb102af1-e0e0-477d-b8d8-d2a64d93a123.png)
 
