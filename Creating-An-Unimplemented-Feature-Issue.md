@@ -1,12 +1,12 @@
-## Issue Naming Scheme Convention
+# Issue Naming Scheme Convention
 
-### There are three types of issues you can create relating to unimplemented features:
+## There are three types of issues you can create relating to unimplemented features:
 
 All of these are generally printed in yellow on the console.
 
-#### Protocols
+### Protocols
 
-These are sent from the `MessagePump` via the `NetworkLogger`, and look as follows:
+#### These are sent from the `MessagePump` via the `NetworkLogger`, and look as follows:
 
 ![image](https://user-images.githubusercontent.com/51069105/217858220-06a9363f-ca50-4b23-9af7-a8532c9244d2.png)
 
@@ -14,9 +14,9 @@ When creating your issue, it should title with `PROTOCOL: [PROTOCOL NAME] - [WHA
 
 With this, the protocol name is `dg`, as follows after `Unhandled packet`.
 
-#### Web Requests
+### Web Requests
 
-These are sent from the RequestLogger, and will begin with `404`, as well as the URL it is trying to connect to.
+#### These are sent from the RequestLogger, and will begin with `404`, as well as the URL it is trying to connect to.
 
 ![image](https://user-images.githubusercontent.com/51069105/217859266-6ff0d79c-2a05-4087-a537-66efdb2e432e.png)
 
@@ -24,9 +24,9 @@ When creating your issue, it should title with `WEB: [SHORTENED WEB URL] - [WHAT
 
 For example, I may put the shortened URL as Chat/.../PhraseCheck, as it gives enough information to understand what this function does, whilst still keeping it brief.
 
-#### Entities
+### Entities
 
-These are sent from `State`, and will begin with `Unhandled '[EVENT]' Sync Event For X`.
+#### These are sent from `State`, and will begin with `Unhandled '[EVENT]' Sync Event For X`.
 
 ![image](https://user-images.githubusercontent.com/51069105/217863107-fb102af1-e0e0-477d-b8d8-d2a64d93a123.png)
 
