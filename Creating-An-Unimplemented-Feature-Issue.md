@@ -17,7 +17,8 @@ With this, the protocol name is `dg`, as follows after `Unhandled packet`.
 ### Web Requests
 
 #### These are sent from the RequestLogger, and will begin with `404`, as well as the URL it is trying to connect to, and looks as follows:
-![image](https://user-images.githubusercontent.com/51069105/217859266-6ff0d79c-2a05-4087-a537-66efdb2e432e.png)
+
+![image](https://user-images.githubusercontent.com/51069105/217882812-3ef8cdf0-f19c-48e9-ae0b-06ba7e285469.png)
 
 When creating your issue, it should title with `WEB: [SHORTENED WEB URL] - [WHAT YOU THINK THE WEB REQUEST DOES]`. In the description of the issue, you should attach a screenshot of the web request (like shown above, including the purple TRACE message before it), followed by a brief description of what you did to invoke this. The shortened URL should include the first 1-2 components, followed by ..., and the last component of the URL.
 
