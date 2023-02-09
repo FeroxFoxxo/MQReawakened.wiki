@@ -11,7 +11,8 @@
 ## Development 
 - [Setting up the development environment](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment)
 - [Getting started with dependency injection](https://github.com/FeroxFoxxo/MQReawakened/wiki/Dependency-Injection)
-- [Creating your first pull request](https://github.com/FeroxFoxxo/MQReawakened/wiki/Your-First-Pull-Request) 
-- [Troubleshooting](https://github.com/FeroxFoxxo/MQReawakened/wiki/Troubleshooting) 
+- [Creating your first pull request](https://github.com/FeroxFoxxo/MQReawakened/wiki/Your-First-Pull-Request)
+- [Troubleshooting](https://github.com/FeroxFoxxo/MQReawakened/wiki/Troubleshooting)
+- [Creating an issue for unimplemented features](https://github.com/FeroxFoxxo/MQReawakened/wiki/Creating-An-Issue)
 
 ## Project Structure
