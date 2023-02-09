@@ -24,7 +24,7 @@ When creating your issue, it should title with `WEB: [SHORTENED WEB URL] - [WHAT
 
 For example, I may put the shortened URL as Chat/.../PhraseCheck, as it gives enough information to understand what this function does, whilst still keeping it brief.
 
-### Entities
+#### Entities
 
 These are sent from `State`, and will begin with `Unhandled '[EVENT]' Sync Event For X`.
 
