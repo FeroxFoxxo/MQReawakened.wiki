@@ -13,6 +13,6 @@
 - [Getting started with dependency injection](https://github.com/FeroxFoxxo/MQReawakened/wiki/Dependency-Injection)
 - [Creating your first pull request](https://github.com/FeroxFoxxo/MQReawakened/wiki/Your-First-Pull-Request)
 - [Troubleshooting](https://github.com/FeroxFoxxo/MQReawakened/wiki/Troubleshooting)
-- [Creating an issue for unimplemented features](https://github.com/FeroxFoxxo/MQReawakened/wiki/Creating-An-Issue)
+- [Creating an unimplemented feature issue](https://github.com/FeroxFoxxo/MQReawakened/wiki/Creating-An-Issue)
 
 ## Project Structure
