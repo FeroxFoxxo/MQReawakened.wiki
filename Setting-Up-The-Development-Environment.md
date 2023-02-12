@@ -32,7 +32,7 @@ To clone the MQReawakened repository, please click `Clone a Repository` inside V
 
 ### Importing the game source code into MQReawakened
 
-To import the DLLs, containing the code for the original game, into MQReawakened, copy all the files **from** `game/[GAME]_Data/Managed`, a folder in the original game, **into** `MQReawaken/Server.Reawakened/Dependencies`, the folder in the cloned version of the repository from Visual Studio. If this `Dependencies` directory does not exist, create it.
+To import the DLLs, containing the code for the original game, into MQReawakened, copy all the files **from** `game/[GAME]_Data/Managed`, a folder in the original game directory, **into** `MQReawaken/Server.Reawakened/Dependencies`, a folder in the cloned repository from Visual Studio. If this `Dependencies` directory does not exist, create it.
 
 ### First time building
 
