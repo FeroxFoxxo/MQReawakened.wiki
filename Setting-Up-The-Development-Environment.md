@@ -36,7 +36,7 @@ To import the DLLs, containing the code for the original game, into MQReawakened
 
 ### First time building
 
-Check to see if you're in the solution by going to the bottom right and clicking "Solution Explorer". Then, look at the bottom of this for a purple icon labeled `MQReawaken.sln`. Double-click on this to open the project. Then press the green "Init" button at the top of Visual Studio to build and run the server. After this, the server will prompt you with the following, where all files shown are in the `MQReawaken\Init\bin\Debug` directory, as this is the default build output:
+Check to see if you're in the solution by going to the bottom right and clicking "Solution Explorer". Then, look at the bottom of this for a purple icon labeled `MQReawaken.sln`. Double-click on this to open the project. Then, press the green "Init" button at the top of Visual Studio to build and run the server. After this, the server will prompt you with the following, where all files shown are in the `MQReawaken\Init\bin\Debug` directory, as this is the default build output:
 
 * User data for your default login, including a chosen `username`, `password`, `gender` and `date of birth`. This is saved locally in `Saves/account.json` and `Saves\userinfo.json`.
 
