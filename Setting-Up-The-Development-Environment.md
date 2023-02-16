@@ -62,9 +62,9 @@ The current asset bundle loading system **does not work**, and so on running the
 
 On load of **any** new asset, you will run into the client requesting these from the server. Such, every time you start to see these messages related to loading in bundled files pop up, followed by a subsequent crash of the client, you must repeat the `replaceCaches` process described above.
 
-**Each time you are done with the server, and wish to close it, please run the `shutdown` command, so your progress gets saved to the disk.**
+**Each time you are done with the server and wish to close it, please run the `shutdown` command, so your progress gets saved to the disk.**
 
-## Fixing the original game
+## Fixing the original game (OPTIONAL)
 
 ### Setting up advanced logging
 
