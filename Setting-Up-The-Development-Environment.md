@@ -64,6 +64,13 @@ On load of **any** new asset, you will run into the client requesting these from
 
 **Each time you are done with the server and wish to close it, please run the `shutdown` command, so your progress gets saved to the disk.**
 
+## How to update the project in Visual Studio
+
+- Go into the "Git Changes" tab.
+- Press the "pull" button.
+
+![image](https://user-images.githubusercontent.com/51069105/217653001-659cdd96-79b1-455f-a939-d249d86992b8.png)
+
 ## Fixing the original game (OPTIONAL)
 
 ### Setting up advanced logging
@@ -84,9 +91,3 @@ Use [DNSpy](https://github.com/dnSpy/dnSpy), like shown above, to replace the fo
 
 ![image](https://user-images.githubusercontent.com/51069105/217656002-f1d7f8e4-8ddb-4a0b-8c04-2ff7080b2714.png)
 
-## How to update the project in Visual Studio
-
-- Go into the "Git Changes" tab.
-- Press the "pull" button.
-
-![image](https://user-images.githubusercontent.com/51069105/217653001-659cdd96-79b1-455f-a939-d249d86992b8.png)
