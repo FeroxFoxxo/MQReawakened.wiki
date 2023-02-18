@@ -1,3 +1,5 @@
+## Before you start!
+
 We're sorry you're running into issues! Please keep in mind before you continue that we are volunteers, and don't get paid to do such. As such, you should be aiming to help us as much as possible by making detailed descriptions of your issues, and sending the full files if requested below. **Please do not send screenshots of the required logs, as this can hide information necessary.** 
 
 ## How to report errors
