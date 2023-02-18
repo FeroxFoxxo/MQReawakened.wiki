@@ -1,6 +1,8 @@
+We're sorry you're running into issues! Please keep in mind before you continue that we are volunteers, and don't get paid to do such. As such, you should be aiming to help us as much as possible by making detailed descriptions of your issues, and sending the full files if requested below. **Please do not send screenshots of the required logs, as this can hide information necessary.** 
+
 ## How to report errors
 
-Please send any/all necessary log files in `MQReawaken\Init\bin\Debug\Logs` if you are building from the source. This can be done through a ZIP file. Else, if you're using a standalone build, it will simply just be in the `Logs` folder. Please also send the output log of the game in `game/[GAME]_Data/output_log.txt`. Both these logs are vital for us to diagnose your support query.
+Please **send** any/all necessary log **files** in `MQReawaken\Init\bin\Debug\Logs` if you are building from the source. This can be done through a ZIP file. Else, if you're using a standalone build, it will simply just be in the `Logs` folder. Please also send the output log of the game in `game/[GAME]_Data/output_log.txt`. Both these logs are vital for us to diagnose your support query.
 
 ## How to clean the project
 
