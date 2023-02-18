@@ -1,10 +1,12 @@
 ## How to report errors
 
-Please send any/all necessary log files in `MQReawaken\Init\bin\Debug\Logs` if you are building from the source. This can be done through a ZIP file. Else, if you're using a standalone build, it will simply just be in the `Logs` folder. Please also send the output log of the game in `game/[GAME]_Data/output_log.txt`.
+Please send any/all necessary log files in `MQReawaken\Init\bin\Debug\Logs` if you are building from the source. This can be done through a ZIP file. Else, if you're using a standalone build, it will simply just be in the `Logs` folder. Please also send the output log of the game in `game/[GAME]_Data/output_log.txt`. Both these logs are vital for us to diagnose your support query.
 
 ## How to clean the project
 
-All the files stored for the local build of the project can be found in `MQReawaken\Init\bin` (view this in your File Explorer, as it won't show up in Visual Studio). Please delete this folder, if you ever run into issues, as it will rebuild everything.
+All the files stored for the server for the project can be found in `MQReawaken\Init\bin` (view this in your File Explorer, as it won't show up in Visual Studio). Please delete this folder, if you ever run into issues, as it will rebuild everything.
+
+You may also want to run the `clearWebCache` command if you are having any issues with the assets not loading.
 
 ## Fixing dependency errors
 
