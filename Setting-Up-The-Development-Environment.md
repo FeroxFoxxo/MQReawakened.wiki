@@ -18,9 +18,9 @@ Make sure you have the following dependencies downloaded:
 
 * Cached Asset Bundles
 
-    * ORIGINALLY located in `AppData\LocalLow\Unity\WebPlayer\Cache`. You will want to move everything out of this folder if files already exist and alert people of it.
+    * ORIGINALLY located in `AppData\LocalLow\Unity\WebPlayer\Cache`. You will want to move everything out of this folder if files already exist and alert people of it. This is what we rely on to recache files.
 
-    * If you do not have this, there is a version that has been preserved on the [Web Archive](https://tiny.one/MQRCache).
+    * If you do not have this folder, as is likely the case, there is a version that has been preserved on the [Web Archive](https://tiny.one/MQRCache).
 
 NB: The Internet Archive is a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Please see [here](https://archive.org/about/) for more information.
 
