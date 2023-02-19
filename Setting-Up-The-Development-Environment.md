@@ -24,6 +24,8 @@ Make sure you have the following dependencies downloaded:
 
 NB: The Internet Archive is a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Please see [here](https://archive.org/about/) for more information.
 
+We are not associated with these Web Archive uploads, as are independent of this project.
+
 ## Running The Server
 
 ### Cloning the repository
