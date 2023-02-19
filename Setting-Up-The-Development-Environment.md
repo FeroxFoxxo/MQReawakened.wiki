@@ -18,7 +18,7 @@ Make sure you have the following dependencies downloaded:
 
 * Cached Asset Bundles
 
-    * Located in `AppData\LocalLow\Unity\WebPlayer\Cache`.
+    * ORIGINALLY located in `AppData\LocalLow\Unity\WebPlayer\Cache`. You will want to move everything out of this folder if files already exist and alert people of it.
 
     * If you do not have this, there is a version that has been preserved on the [Web Archive](https://tiny.one/MQRCache).
 
