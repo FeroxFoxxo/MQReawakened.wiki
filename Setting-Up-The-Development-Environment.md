@@ -48,9 +48,15 @@ After this, the server will prompt you with the following, where all files shown
 
 * The location of the game's settings.txt file. Generally located in its root directory, though < 2014 may be stored in the `launcher` directory.
 
+![image](https://user-images.githubusercontent.com/51069105/219905624-ccf67c5e-045c-460e-9ab0-0181fa00a498.png)
+
 * The location of the cached asset bundles. There will be a root `__info` file at the head of your stored cache. If you are using multiple caches, you can combine them by creating a blank `__info` file with **no file extension** in a parent directory containing these.
 
-* Whether the cache should flush on server start. You should press `N` here if you have not run the game before on this computer. If you have used the original game, you should save these caches down - these are what you should use as your stored cache beforementioned, dragged out of this temporary folder. If you have used MQReawakened before, you should not save these, as the purpose of this is to delete the files the server has created itself. This root `__info` file, if it exists, should be stored in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. This folder should NOT be your stored cache folder shown above.
+![image](https://user-images.githubusercontent.com/51069105/219905662-488be6d1-6eaa-4b00-86e1-50d371660714.png)
+
+* Whether the cache should flush on server start. You should press `N` here if you have not run the game before on this computer. If you have used the original game, you should save these caches down - these are what you should use as your stored cache beforementioned, dragged out of this temporary folder. If you have used MQReawakened before, you should not save these, as the purpose of this is to delete the files the server has created itself. This root `__info` file, if it exists, should be stored in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. This folder **should NOT** be your stored cache folder shown above.
+
+![image](https://user-images.githubusercontent.com/51069105/219905774-45a3d0a8-074b-4ff0-a4b5-93e0cc48b7c1.png)
 
     * If you choose this option, you should enable flushing on each start of the server, in the next prompt. It will be slower, but ensure that any bugs with asset bundle loading will be able to be fixed.
 
