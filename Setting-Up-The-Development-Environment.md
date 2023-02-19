@@ -56,7 +56,7 @@ After this, the server will prompt you with the following, where all files shown
 
 * Whether the cache should flush on server start. You should press `N` here if you have not run the game before on this computer. If you have used the original game, you should save these caches down - these are what you should use as your stored cache beforementioned, dragged out of this temporary folder. If you have used MQReawakened before, you should not save these, as the purpose of this is to delete the files the server has created itself. This root `__info` file, if it exists, should be stored in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. This folder **should NOT** be your stored cache folder shown above.
 
-![image](https://user-images.githubusercontent.com/51069105/219905774-45a3d0a8-074b-4ff0-a4b5-93e0cc48b7c1.png)
+![image](https://user-images.githubusercontent.com/51069105/219905781-71e5bb62-9437-4750-bc5f-363500d64f47.png)
 
     * If you choose this option, you should enable flushing on each start of the server, in the next prompt. It will be slower, but ensure that any bugs with asset bundle loading will be able to be fixed.
 
