@@ -52,7 +52,7 @@ After this, the server will prompt you with the following, where all files shown
 
 ![image](https://user-images.githubusercontent.com/51069105/219905624-ccf67c5e-045c-460e-9ab0-0181fa00a498.png)
 
-* The location of the cached asset bundles. There will be a root `__info` file at the head of your stored cache. If you are using multiple caches, you can combine them by creating a blank `__info` file with **no file extension** in a parent directory containing these.
+* The location of the cached asset bundles. There will be a root `__info` file at the head of your stored cache. If you are using multiple caches, you can combine them by creating a blank `__info` file with **no file extension** in a parent directory containing these. If you do not know how to turn off file extension hiding, [please use this article from Adobe](https://helpx.adobe.com/x-productkb/global/show-hidden-files-folders-extensions.html).
 
 ![image](https://user-images.githubusercontent.com/51069105/219905662-488be6d1-6eaa-4b00-86e1-50d371660714.png)
 
