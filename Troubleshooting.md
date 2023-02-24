@@ -6,6 +6,9 @@ We're sorry you're running into issues! Please keep in mind before you continue 
 
 Please **send** any/all necessary log **files** (**not** as screenshots) to us. If you are building from the source it will be in `MQReawaken\Init\bin\Debug\Logs`. Else, if you're using a standalone build, it will simply just be in the `Logs` folder. If there are multiple, you can right-click this folder and then use `Compress to zip file`, and send this. Please also send the output log of the original game itself, which can be found in `game/[GAME]_Data/output_log.txt`. Both these logs are vital for us to diagnose your support query.
 
+![image](https://user-images.githubusercontent.com/51069105/221075192-0afec479-9250-4a28-8ca4-a643de84885b.png)
+![image](https://user-images.githubusercontent.com/51069105/221075364-b78396c2-dfad-4ab8-badb-59b83fa4e6af.png)
+
 ## How to clean the project, to revert anything you've done
 
 All the files stored for the server for the project can be found in `MQReawaken\Init\bin` (view this in your File Explorer, as it won't show up in Visual Studio). Please delete this folder, if you ever run into issues, as it will rebuild everything.
