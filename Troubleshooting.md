@@ -15,6 +15,8 @@ All the files stored for the server for the project can be found in `MQReawaken\
 
 You may also want to run the `clearWebCache` command if you are having any issues with the assets not loading.
 
+![image](https://user-images.githubusercontent.com/51069105/221075539-79083187-550c-40a2-8eba-15fbc5994222.png)
+
 ## Fixing dependency errors, for example, relating to Thrift
 
 If you have any issues regarding dependencies, make sure you have added them ALL into your `MQReawakened/Dependencies` folder, as detailed [here](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment). If that doesn't work, find which project is throwing the errors, and then remove the related dependencies, by going into its "Dependencies" folder, right-clicking the DLLs causing the issue, and pressing "delete". Then press `Add Project Reference`, `Browse`, and re-add the dependencies you had removed. Make sure first that you use the dependencies from the 2014 version, as there can be idiosyncrasies between clients' code. An example of this process, and what your assemblies should look like, are posted below
