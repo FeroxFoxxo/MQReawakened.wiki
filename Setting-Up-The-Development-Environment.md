@@ -70,7 +70,7 @@ The server will then detect all the cached assets you have provided and compile 
 
 - To switch to using our server, rather than singleplayer, please run the command 'changeOperationalMode' in the console.
 
-- You want to press 'N' for singleplayer, 'Y' for connecting to a server, and then the address is mqreawaken.games.
+- You want to press 'N' for singleplayer, 'Y' for connecting to a server, and then the address is `mqreawaken.games`.
 
 - To create an account, once your launcher opens, simply press the Create a new account button at the bottom!
 
@@ -78,6 +78,7 @@ The server will then detect all the cached assets you have provided and compile 
 
 All you need to do is use the publish option in the Init project, move it to your server, install Nginx, and use the following script to create a reverse proxy.
 
+```
 server {
     listen 80;
     listen [::]:80;
@@ -90,11 +91,11 @@ server {
         proxy_pass http://localhost:8080;
     }
 }
+```
 
+Where `mqreawaken.games` is the domain name of your website, and this file goes into `/etc/nginx/sites-avaliable/mqreawaken.games`
 
-Where mqreawaken.games is the domain name of your website, and this file goes into /etc/nginx/sites-avaliable/mqreawaken.games
-
-If you are on Linux, you can run the game using ASPNETCORE_URLS=http://0.0.0.0:8080/ ./Init
+If you are on Linux, you can run the game using `ASPNETCORE_URLS=http://0.0.0.0:8080/ ./Init`
 
 ### Running the game
 
