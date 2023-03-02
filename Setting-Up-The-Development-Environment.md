@@ -54,6 +54,8 @@ After this, the server will prompt you with the following, where all files shown
 
 * The location of the cached asset bundles. There will be a root `__info` file at the head of your stored cache. If you are using multiple caches, you can combine them by creating a blank `__info` file with **no file extension** in a parent directory containing these. If you do not know how to turn off file extension hiding, [please use this article from Adobe](https://helpx.adobe.com/x-productkb/global/show-hidden-files-folders-extensions.html).
 
+* Whether you want to be put into multiplayer or singleplayer mode. Instructions for joining the multiplayer community server are below, as with how to set up your own.
+
 ![image](https://user-images.githubusercontent.com/51069105/219905662-488be6d1-6eaa-4b00-86e1-50d371660714.png)
 
 * Whether the cache should flush on server start. You should press `N` here if you have not run the game before on this computer. If you have used the original game, you should save these caches down - these are what you should use as your stored cache beforementioned, dragged out of this temporary folder. If you have used MQReawakened before, you should not save these, as the purpose of this is to delete the files the server has created itself. This root `__info` file, if it exists, should be stored in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. This folder **should NOT** be your stored cache folder shown above.
@@ -63,6 +65,36 @@ After this, the server will prompt you with the following, where all files shown
     * If you choose this option, you should enable flushing on each start of the server, in the next prompt. It will be slower, but ensure that any bugs with asset bundle loading will be able to be fixed.
 
 The server will then detect all the cached assets you have provided and compile a dictionary of them. This commonly takes ~20 minutes, so sit back and have a coffee!
+
+### Setting up multiplayer
+
+- To switch to using our server, rather than singleplayer, please run the command 'changeOperationalMode' in the console.
+
+- You want to press 'N' for singleplayer, 'Y' for connecting to a server, and then the address is mqreawaken.games.
+
+- To create an account, once your launcher opens, simply press the Create a new account button at the bottom!
+
+### Setting up to be a server
+
+All you need to do is use the publish option in the Init project, move it to your server, install Nginx, and use the following script to create a reverse proxy.
+
+server {
+    listen 80;
+    listen [::]:80;
+
+    server_name mqreawaken.games www.mqreawaken.games;
+
+    location / {
+        client_max_body_size 10m;
+        proxy_set_header X-Forwarded-For $http_x_forwarded_for;
+        proxy_pass http://localhost:8080;
+    }
+}
+
+
+Where mqreawaken.games is the domain name of your website, and this file goes into /etc/nginx/sites-avaliable/mqreawaken.games
+
+If you are on Linux, you can run the game using ASPNETCORE_URLS=http://0.0.0.0:8080/ ./Init
 
 ### Running the game
 
