@@ -72,7 +72,7 @@ The server will then detect all the cached assets you have provided and compile 
 
 - You want to press 'N' for singleplayer, 'Y' for connecting to a server, and then the address is `mqreawaken.games`.
 
-- To create an account, once your launcher opens, simply press the Create a new account button at the bottom!
+- To create an account, once your launcher opens, simply press the `Create a new account` button at the bottom!
 
 ### Setting up to be a server
 
