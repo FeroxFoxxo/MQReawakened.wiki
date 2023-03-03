@@ -76,7 +76,13 @@ The server will then detect all the cached assets you have provided and compile 
 
 ### Setting up to be a server
 
-All you need to do is use the publish option in the Init project, move it to your server, install Nginx, and use the following script to create a reverse proxy.
+All you need to do is use the publish option in the Init project by right-clicking -> Publish. I recommend the following settings for installing on a Linux server.
+
+![image](https://user-images.githubusercontent.com/51069105/222716835-d7f5cbcd-27af-44d0-849c-22bc3d61927f.png)
+
+Move it to your server and install Nginx. If you do not know how to do this, there is a link [here](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-22-04).
+
+Use the following script to create a reverse proxy.
 
 ```
 server {
@@ -93,11 +99,13 @@ server {
 }
 ```
 
-This file goes into `/etc/nginx/sites-avaliable/DOMAIN`.
+This file goes into `/etc/nginx/sites-avaliable/DOMAIN`. Remember to make a link with it to `sudo ln -s /etc/nginx/sites-available/DOMAIN /etc/nginx/sites-enabled/`, and `sudo systemctl restart nginx`.
 
 `DOMAIN` is the domain name of your website. For example, mqreawaken.games.
 
-If you are on Linux, you can run the game using `ASPNETCORE_URLS=http://0.0.0.0:8080/ ./Init`
+If you are on Linux, you can run the game using `ASPNETCORE_URLS=http://0.0.0.0:8080/ ./Init`.
+
+If you want to host it for extended periods of time, you can use a service like TMUX, which may be preinstalled. Simply use `tmux` to start a session, `Control+B` + `D` to exit it, and `tmux attach -t 0` to reattach to that session.
 
 Then, when configuring operational mode, put in the IP Address or domain that is directed at your server. If you choose not to put these in, the server will ping another to find its own external address.
 
