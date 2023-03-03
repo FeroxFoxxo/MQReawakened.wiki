@@ -44,7 +44,7 @@ You may get a message saying if you want to install SSL certificates as part of 
 
 After this, the server will prompt you with the following, where all files shown are in the `MQReawaken\Init\bin\Debug` directory, as this is the default build output:
 
-* Whether you want to be put into multiplayer or singleplayer mode. Instructions for joining the multiplayer community server are below, as with how to set up your own.
+* Whether you want to be put into multiplayer or single-player mode. Instructions for joining the multiplayer community server are below](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment#setting-up-multiplayer), as with [how to set up your own](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment#setting-up-to-be-a-server). Else, just press 'y' for single-player mode in the first prompt.
 
 * User data for your default login, including a chosen `username`, `password`, `gender` and `date of birth`. This is saved locally in `Saves/account.json` and `Saves\userinfo.json`.
 
@@ -97,6 +97,8 @@ Where `mqreawaken.games` is the domain name of your website, and this file goes 
 
 If you are on Linux, you can run the game using `ASPNETCORE_URLS=http://0.0.0.0:8080/ ./Init`
 
+Then, when configuring operational mode, put in the IP Address or domain that is directed at your server. If you choose not to put these in, the server will ping another to find its own external address.
+
 ### Running the game
 
 Once you have completed this stage, you can log in using the username and password you have prior specified. It is recommended to choose to remember your username and password in the launcher for easier use.
@@ -132,7 +134,7 @@ You can then save the DLL file back to the same place it was originally.
 
 ### Setting up Omniture tracking
 
-Use [DNSpy](https://github.com/dnSpy/dnSpy), like shown above, to replace the following fields shown in pink with "localhost".
+Use [DNSpy](https://github.com/dnSpy/dnSpy), as shown above, to replace the following fields shown in pink with "localhost".
 
 ![image](https://user-images.githubusercontent.com/51069105/217656002-f1d7f8e4-8ddb-4a0b-8c04-2ff7080b2714.png)
 
