@@ -80,7 +80,7 @@ All you need to do is use the publish option in the Init project by right-clicki
 
 ![image](https://user-images.githubusercontent.com/51069105/222716835-d7f5cbcd-27af-44d0-849c-22bc3d61927f.png)
 
-Move it to your server and install Nginx. If you do not know how to do this, there is a link [here](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-22-04).
+Move all the files in the publish directory shown in the target location above to your own server and install a web server like Nginx. If you do not know how to do this, there is a link [here](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-22-04).
 
 Use the following script to create a reverse proxy.
 
