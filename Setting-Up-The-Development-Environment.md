@@ -101,7 +101,7 @@ server {
 
 This file goes into `/etc/nginx/sites-avaliable/DOMAIN`. Remember to make a link with it to `sudo ln -s /etc/nginx/sites-available/DOMAIN /etc/nginx/sites-enabled/`, and `sudo systemctl restart nginx`.
 
-`DOMAIN` is the domain name of your website. For example, mqreawaken.games.
+`DOMAIN` is the domain name of your website. For example, `mqreawaken.games`.
 
 If you are on Linux, you can run the game using `ASPNETCORE_URLS=http://0.0.0.0:8080/ ./Init`.
 
