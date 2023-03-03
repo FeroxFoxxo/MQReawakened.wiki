@@ -44,6 +44,8 @@ You may get a message saying if you want to install SSL certificates as part of 
 
 After this, the server will prompt you with the following, where all files shown are in the `MQReawaken\Init\bin\Debug` directory, as this is the default build output:
 
+* Whether you want to be put into multiplayer or singleplayer mode. Instructions for joining the multiplayer community server are below, as with how to set up your own.
+
 * User data for your default login, including a chosen `username`, `password`, `gender` and `date of birth`. This is saved locally in `Saves/account.json` and `Saves\userinfo.json`.
 
 * Whether you wish to enable protocols that are handled and would otherwise fill the console, including `ss` (sync), `Pp` (ping), `ku` (clock). Generally, press 'N' unless you are dealing directly with them. You can add/remove these manually using the `IgnoreProtocolType` array in `Configs\InternalServerConfig.json`.
@@ -54,15 +56,13 @@ After this, the server will prompt you with the following, where all files shown
 
 * The location of the cached asset bundles. There will be a root `__info` file at the head of your stored cache. If you are using multiple caches, you can combine them by creating a blank `__info` file with **no file extension** in a parent directory containing these. If you do not know how to turn off file extension hiding, [please use this article from Adobe](https://helpx.adobe.com/x-productkb/global/show-hidden-files-folders-extensions.html).
 
-* Whether you want to be put into multiplayer or singleplayer mode. Instructions for joining the multiplayer community server are below, as with how to set up your own.
-
 ![image](https://user-images.githubusercontent.com/51069105/219905662-488be6d1-6eaa-4b00-86e1-50d371660714.png)
 
 * Whether the cache should flush on server start. You should press `N` here if you have not run the game before on this computer. If you have used the original game, you should save these caches down - these are what you should use as your stored cache beforementioned, dragged out of this temporary folder. If you have used MQReawakened before, you should not save these, as the purpose of this is to delete the files the server has created itself. This root `__info` file, if it exists, should be stored in `C:\Users\USER\AppData\LocalLow\Unity\WebPlayer\Cache`. This folder **should NOT** be your stored cache folder shown above.
 
 ![image](https://user-images.githubusercontent.com/51069105/219905781-71e5bb62-9437-4750-bc5f-363500d64f47.png)
 
-    * If you choose this option, you should enable flushing on each start of the server, in the next prompt. It will be slower, but ensure that any bugs with asset bundle loading will be able to be fixed.
+* If you choose this option, you should enable flushing on each start of the server, in the next prompt. It will be slower, but ensure that any bugs with asset bundle loading will be able to be fixed.
 
 The server will then detect all the cached assets you have provided and compile a dictionary of them. This commonly takes ~20 minutes, so sit back and have a coffee!
 
