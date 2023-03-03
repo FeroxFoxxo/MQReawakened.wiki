@@ -76,7 +76,7 @@ The server will then detect all the cached assets you have provided and compile 
 
 ### Setting up to be a server
 
-All you need to do is use the publish option in the Init project by right-clicking -> Publish. I recommend the following settings for installing on a Linux server.
+All you need to do is publish the project to an executable file by right-clicking the Init project and pressing Publish. I recommend the following settings for installing on a Linux server.
 
 ![image](https://user-images.githubusercontent.com/51069105/222716835-d7f5cbcd-27af-44d0-849c-22bc3d61927f.png)
 
