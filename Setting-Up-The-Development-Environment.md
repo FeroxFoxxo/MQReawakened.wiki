@@ -107,7 +107,9 @@ If you are on Linux, you can run the game using `ASPNETCORE_URLS=http://0.0.0.0:
 
 If you want to host it for extended periods of time, you can use a service like TMUX, which may be preinstalled. Simply use `tmux` to start a session, `Control+B` + `D` to exit it, and `tmux attach -t 0` to reattach to that session.
 
-Then, when configuring operational mode, put in the IP Address or domain that is directed at your server. If you choose not to put these in, the server will ping another to find its own external address.
+Then, when configuring operational mode, put in the IP Address or domain that is directed at your server. If you choose not to put these in, the server will ping another to find its own external address, however; this may not be correct.
+
+If you are unable to connect to the server externally, please ensure that NGINX is allowed through the firewall, as well as the default port of the server of 8080 and 9339.
 
 ### Running the game
 
