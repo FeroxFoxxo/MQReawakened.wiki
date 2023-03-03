@@ -83,7 +83,7 @@ server {
     listen 80;
     listen [::]:80;
 
-    server_name mqreawaken.games www.mqreawaken.games;
+    server_name DOMAIN www.DOMAIN;
 
     location / {
         client_max_body_size 10m;
@@ -93,7 +93,9 @@ server {
 }
 ```
 
-Where `mqreawaken.games` is the domain name of your website, and this file goes into `/etc/nginx/sites-avaliable/mqreawaken.games`
+This file goes into `/etc/nginx/sites-avaliable/DOMAIN`.
+
+`DOMAIN` is the domain name of your website. For example, mqreawaken.games.
 
 If you are on Linux, you can run the game using `ASPNETCORE_URLS=http://0.0.0.0:8080/ ./Init`
 
