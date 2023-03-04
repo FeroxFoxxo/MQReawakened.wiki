@@ -44,7 +44,7 @@ You may get a message saying if you want to install SSL certificates as part of 
 
 After this, the server will prompt you with the following, where all files shown are in the `MQReawaken\Init\bin\Debug` directory, as this is the default build output:
 
-* Whether you want to be put into multiplayer or single-player mode. Instructions for joining the multiplayer community server are below](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment#setting-up-multiplayer), as with [how to set up your own](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment#setting-up-to-be-a-server). Else, just press 'y' for single-player mode in the first prompt.
+* Whether you want to host a server, or play on one, in which case whether you want to be put into multi-player or single-player mode. Instructions for joining the multiplayer community server are below](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment#setting-up-multiplayer), as with [how to set up your own](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment#setting-up-to-be-a-server). Else, just press 'y' for playing, and 'n' to use single-player mode in the first prompt.
 
 * User data for your default login, including a chosen `username`, `password`, `gender` and `date of birth`. This is saved locally in `Saves/account.json` and `Saves\userinfo.json`.
 
@@ -70,7 +70,7 @@ The server will then detect all the cached assets you have provided and compile 
 
 - To switch to using our server, rather than singleplayer, please run the command 'changeOperationalMode' in the console.
 
-- You want to press 'N' for singleplayer, 'Y' for connecting to a server, and then the address is `mqreawaken.games`.
+- You want to press 'Y' for playing the game, 'Y' for connecting to a server, and then the address is `mqreawaken.games`.
 
 - To create an account, once your launcher opens, simply press the `Create a new account` button at the bottom!
 
