@@ -28,3 +28,18 @@ First, how would the client process the protocol? Using the information we know 
 1. SmartFoxClient receives the protocol from the server and processes it, finding the name and type of the protocol
 2. A2mCore is then handed the processed response, formatting incoming data specifically to that protocol's requirements
 3. Assembly-CSharp finally handles this formatted data, which it runs the game logic for.
+
+As I previously mentioned, this is a **system** protocol. We can see this, as the message (msg) type (t) is set to system (sys). A lot of reverse engineering is guessing what these variables might mean. In this context, these variable names make sense.
+
+Typically, protocols in this XML format are system protocols.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/8ddf1c39-77c1-48f5-84fe-1e599abd46ff)
+
+We can guess that SmartFox has something to do with handling this protocol. A couple of ways to find this mystery method to handle verChk's response can be found below:
+- We could look through all the methods in SmartFox's assembly to find the method we might be after.
+- In the search-mode "method", look for something in SmartFox relating to "XML" and "receive".
+- A smarter way of doing this is to search for "msg t" in search mode "constant" (which are the arguments in the sent protocol), which the client might also look for as part of incoming protocols.
+
+TLDR; There are countless ways to problem-solve your way to these methods! Doing so, we land on the method below:
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/69df060f-cf3b-49e0-ac69-6b30dd70525f)
