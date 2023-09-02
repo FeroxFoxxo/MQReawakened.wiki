@@ -12,6 +12,9 @@ So, you want to develop on MQR? Great! Let's get started ❤️
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/f78fdc18-b81e-4d07-aed8-f940f34643c7)
 
 * Note, If you have any updates pending, click the down arrow to pull/get updates from the repository.
-  If you're wanting to push your changes to the main repository, make sure you're on the main branch and then press "push".
+  If you want to push your changes to the main repository, make sure you're on the main branch and then press "push".
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2f4809bf-d2a9-49f4-9baa-6ec2c364729f)
+
+5. Click "Run MQR" at the top and follow the steps in previous guides to get into the game.
+- Remember to save before you close the server by running the `shutdown` command!
