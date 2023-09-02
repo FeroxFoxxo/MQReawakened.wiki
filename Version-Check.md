@@ -86,7 +86,7 @@ Such, we might need to dig a layer deeper. By pressing the right arrow on your k
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/7bd1bba2-1533-4c77-9f6c-e64cba019564)
 
-From here, we can see that it's used by SetupMessageHandlers. This looks more like it! Taking a peek into the method, we can tell two "message handlers" are added - sysHandler (system, sys) and extHandler (external, xt)!
+From here, we can see that it's used by SetupMessageHandlers. This looks more like it! Taking a peek into the method, we can tell two "message handlers" are added - sysHandler (system, sys) and extHandler (external, xt).
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2e3d1cf9-5bf4-4d13-8c74-a2d46e01310d)
 
@@ -108,7 +108,9 @@ This makes sense, given the error message of ApiKO (KO, being the inverse of OK)
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/8261afea-5fd0-420a-be9e-e02dca4c8381)
 
-This is optional, as nothing is done with the XML we sent it, but if we follow DispatchEvent (if we inspect/analyze runInQueueMode it's always false) to _DispatchEvent and search for that "OnConnection", we meet the following code.
+Note, Nothing is done with the xml parameter in this method.
+
+If we follow DispatchEvent (if we inspect/analyze runInQueueMode it's always false) to _DispatchEvent and search for that "OnConnection", we meet the following code.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/8f02b512-f635-40c1-a58e-76c3470bbc08)
 
