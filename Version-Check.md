@@ -68,4 +68,14 @@ So, what are these messageHandlers? Let's click on it and take a look.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/eb1e2b18-bf51-4755-bbb4-ef375e4ce59c)
 
-As it seems to be a table/list, 
+As it seems to be a table/list, there must be some code that adds to this list. By right-clicking and pressing "Analyse", we can see, as this is a variable, it is both read and assigned. Assigning the list is unlikely to have any interesting information, as it's simply where the variable is created. What looks more interesting, is the 'AddMessageHandler' method.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/f2e260bb-42b8-4d90-9cd8-538629f1841f)
+
+If we open this up, we can see it takes a key and handler and adds it to this list. Such, we might need to dig a layer deeper. By pressing the right arrow on your keyboard, or clicking the '+' button to the left, let's see where this method is called.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/7bd1bba2-1533-4c77-9f6c-e64cba019564)
+
+From here, we can see that it's used by SetupMessageHandlers. This looks more like it! Taking a peek into the method, we can tell two "message handlers" are added - sysHandler (system, sys) and extHandler (external, xt)!
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2e3d1cf9-5bf4-4d13-8c74-a2d46e01310d)
