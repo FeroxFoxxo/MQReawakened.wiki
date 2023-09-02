@@ -55,3 +55,7 @@ If we look at the class, we can see a few other related methods. A protocol can 
 - STR, with each argument split by '%'.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/c2c11f9e-44e3-40da-9638-3e79c67df36b)
+
+For example, if we click on MSG_STR in the above screenshot, we can see this information listed at the top of the class.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/47a1e153-866e-4f2c-b6ad-71b42e4afef8)
