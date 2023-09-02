@@ -168,3 +168,62 @@ In doing so, we see the class is now underlined in red. If we hover over it, we 
 We can press the lightbulb icon and "Implement abstract class" to add what's missing.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/7d759a11-95c1-497b-9636-1be2d4cb3f38)
+
+Here, we need to set the ProtocolName - "verChk" - and in Run, we can write the code replying to the protocol.
+
+What we know we need to reply with, from our analysis of ApiOK/KO:
+- We need to check the version given to us through the protocol
+- Then send a system XML with apiOK/KO based on whether the client's version matches the server's.
+
+One way we could do this is to always reply with "apiOK", if we know we're only going to use the same version of the client. As XMLs are always used for SYS protocols, using the SendXML method (part of the BaseProtocol class that SysProtocol extends - if you control + click on the class in Visual Studio, you can follow it down to this method.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/b84628f1-1ba7-40bf-94c3-24318c851093)
+
+Note: We saw above that the 'xml' passed into ApiOK isn't used anywhere, hence why 'message' is empty.
+
+Let's run the game and see what happens next!
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/904fcedd-cc19-43d6-9d4c-2a857c1923ae)
+
+Here we can see: 
+- the incoming verChk protocol
+- the outgoing apiOk protocol we just wrote
+- a new protocol called rndK, also of type 'system'
+
+As you might notice, this is new! Next, we'll look into how to implement this protocol.
+
+#### However; think - are we done with this protocol?
+
+No! We're given the version that we don't check, and it will never fail the version check as a result.
+
+If we check how this is implemented on the 'main' branch, we see the following:
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/d00a6f5d-b85e-4676-ba3c-b85e0ea4d168)
+
+What does this do?
+- Gets the version from the xmlDoc. XmlDocument is a class as part of the internal C# library. I won't explain how the node query is written, as there are plenty of resources online. For example, https://zetcode.com/csharp/xmldocument/
+- Sends the XML, with the protocol type as apiOK if version equals SmartFoxClient.GetVersion().Replace(..), else; apiKO
+
+Any class you need can be injected into your protocol by
+- Setting the variable to public
+- Adding 'getters' and 'setters' ( {get;set;} )
+
+* Note, The class has to first be added to the "service provider". I recommend looking into dependency injection if you want to learn more. For example, https://discordnet.dev/guides/dependency_injection/basics.html and https://discordnet.dev/guides/dependency_injection/injection.html
+This class is injected in Server.Reawakened -> Reawakened.cs in the AddServices method.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/b1bfa71f-77c3-4142-b3ec-2392ce32fd19)
+
+* The Server.Reawakened class is where the majority of the server's game logic is stored.
+
+Why are we using GetVersion from the class?
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/863e61b0-2616-4483-9482-506a5cc9c67d)
+
+If we see where the majVersion etc. variables from verChk's HandleSocketConnection are used, it's also found in GetVersion()
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/c518de47-1a46-4aa0-b328-f16b1b544a97)
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/e3cd72c5-c0ee-4b7d-841a-c97b0a6ee8a7)
+
+As these are very similar, if we remove the '.'s, the value of GetVersion will be the same as HandleSocketConnection. By checking against this, we can ensure that the SmartFoxClient and other dependencies of our server matches that of the game that's trying to connect.
+
+Hopefully, that makes sense! Let's move on to the next protocol c:
