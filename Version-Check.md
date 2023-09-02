@@ -146,7 +146,7 @@ For instance, based on the verChk's method, we'd call it:
 
 We then format the class as follows to clean it up. We:
 
-1. Change the file's name to what we set SentProtocolMethod to
+1. Change the class' name to what we set SentProtocolMethod to
 2. Set the class to public
 3. Remove unnecessary imports
 
