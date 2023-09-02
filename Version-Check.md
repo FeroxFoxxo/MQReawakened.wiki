@@ -15,7 +15,7 @@ So, what are these assemblies? Let's have a rundown of the most important:
 - For the game; Assembly-CSharp
 - For the chat; Crisp.AutoSuggest
 - To handle incoming/outgoing game protocols; A2mCore
-- To send/receive protocols for A2mCore to handle; SmartFoxClient
+- For actually sending/receiving the packets containing the protocols for A2mCore to handle; SmartFoxClient
 - For specialised protocols like portals; Thrift
 
 As we want to respond to the 'verChk' protocol, which we can extrapolate is (likely) related to *checking the version of the game*, what is the client looking to be returned by us? Well, let's look into look into the code.
