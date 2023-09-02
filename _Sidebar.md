@@ -17,5 +17,6 @@
 
 ## Developer Tutorials
 - [Switching the branch](https://github.com/FeroxFoxxo/MQReawakened/wiki/Switching-The-Branch)
-- Protocols:
--     [verChk protocol](https://github.com/FeroxFoxxo/MQReawakened/wiki/Version-Check)
+
+Protocols:
+- [verChk protocol](https://github.com/FeroxFoxxo/MQReawakened/wiki/Version-Check)
