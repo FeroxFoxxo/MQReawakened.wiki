@@ -18,3 +18,5 @@ So, you want to develop on MQR? Great! Let's get started ❤️
 
 5. Click "Run MQR" at the top and follow the steps in previous guides to get into the game.
 - Remember to save before you close the server by running the `shutdown` command!
+
+6. When you get into the game, you'll notice it doesn't load in. The idea of this tutorial series is to teach you how to reverse engineer! There will initially only be one message after loading in, which will be as follows:
