@@ -72,10 +72,18 @@ As it seems to be a table/list, there must be some code that adds to this list. 
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/f2e260bb-42b8-4d90-9cd8-538629f1841f)
 
-If we open this up, we can see it takes a key and handler and adds it to this list. Such, we might need to dig a layer deeper. By pressing the right arrow on your keyboard, or clicking the '+' button to the left, let's see where this method is called.
+If we open this up, we can see it takes a key and handler and adds it to this list.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/a10d0550-f081-443a-bab9-312ab52ba065)
+
+Such, we might need to dig a layer deeper. By pressing the right arrow on your keyboard, or clicking the '+' button to the left, let's see where this method is called.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/7bd1bba2-1533-4c77-9f6c-e64cba019564)
 
 From here, we can see that it's used by SetupMessageHandlers. This looks more like it! Taking a peek into the method, we can tell two "message handlers" are added - sysHandler (system, sys) and extHandler (external, xt)!
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2e3d1cf9-5bf4-4d13-8c74-a2d46e01310d)
+
+From the above image, we can see these are both of type IMessageHandler. If we look into this interface, we can find it has that initial HandleMessage method from XMLReceived.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/d2b1d914-f273-46d9-8863-2466591176a8)
