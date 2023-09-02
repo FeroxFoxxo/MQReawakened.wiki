@@ -12,4 +12,7 @@ Apart from that, you can consult the sidebar to the right for all the currently 
 If you ever run into any issues, or you want me to explain how you'd go about implementing a protocol not yet explained, please message me!
 - My email is feroxfoxxo@gmail.com
 
+Otherwise, good luck! Treat this like a puzzle, with each step you do unlocking another portion of the game. I find it quite fun, and I hope you do too :heart:
+- Ferox
+
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/5f5373a6-eafd-4185-9d9f-66be60a69c67)
