@@ -43,3 +43,15 @@ We can guess that SmartFox has something to do with handling this protocol. A co
 TLDR; There are countless ways to problem-solve your way to these methods! Doing so, we land on the method below:
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/69df060f-cf3b-49e0-ac69-6b30dd70525f)
+
+From this, we can glean the following information:
+- It first loads up the XML
+- It gets the type of the protocol (sys for system, xt for external - we'll talk about this one later)
+- It handles the message according to the type of protocol it is.
+
+If we look at the class, we can see a few other related methods. A protocol can either be in the format of:
+- XML, likely if it's a system protocol, surrounded by '<' and '>'.
+- JSON (unlikely), surrounded by '{' and '}'.
+- STR, with each argument split by '%'.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/c2c11f9e-44e3-40da-9638-3e79c67df36b)
