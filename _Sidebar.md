@@ -16,3 +16,4 @@
 - [Creating An Issue](https://github.com/FeroxFoxxo/MQReawakened/wiki/Creating-An-Issue)
 
 ## Developer Tutorials
+- [1. Switching the branch](https://github.com/FeroxFoxxo/MQReawakened/wiki/Switching-The-Branch)
