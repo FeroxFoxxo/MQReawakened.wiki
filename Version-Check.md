@@ -84,6 +84,10 @@ From here, we can see that it's used by SetupMessageHandlers. This looks more li
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2e3d1cf9-5bf4-4d13-8c74-a2d46e01310d)
 
-From the above image, we can see these are both of type IMessageHandler. If we look into this interface, we can find it has that initial HandleMessage method from XMLReceived.
+From the above image, we can see these are both of type IMessageHandler. If we look into this interface, we can find it has that initial HandleMessage method from XMLReceived!
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/d2b1d914-f273-46d9-8863-2466591176a8)
+
+Let's take a look at the HandleMessage from SysHandler. Here, we can see all the incoming system protocols. These are the most fundamental protocols for the game and are all in this one location. Often, the client will be expecting the same type of protocol to the server that it expects back. Taking a look at the list, what is the most likely protocol it wants received? 
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/d110de68-508f-4fa4-b4b5-93f311690046)
