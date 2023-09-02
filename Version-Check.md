@@ -59,3 +59,13 @@ If we look at the class, we can see a few other related methods. A protocol can 
 For example, if we click on MSG_STR in the above screenshot, we can see this information listed at the top of the class.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/47a1e153-866e-4f2c-b6ad-71b42e4afef8)
+
+We can see where these are used by right-clicking, pressing "Analyse", and opening the "Used by" tab. Alternatively, we can also find where XML Received is called by, using the same method.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/432e80fa-05d2-4afc-8636-99c3ac4d62ac)
+
+So, what are these messageHandlers? Let's click on it and take a look.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/eb1e2b18-bf51-4755-bbb4-ef375e4ce59c)
+
+As it seems to be a table/list, 
