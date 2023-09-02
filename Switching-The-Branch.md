@@ -20,3 +20,7 @@ So, you want to develop on MQR? Great! Let's get started ❤️
 - Remember to save before you close the server by running the `shutdown` command!
 
 6. When you get into the game, you'll notice it doesn't load in. The idea of this tutorial series is to teach you how to reverse engineer! There will initially only be one message after loading in, which will be as follows:
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/7e6224e4-0816-4c2f-a6b9-b16e78ead532)
+
+* Notice the name verChk, this is the first protocol we need to develop! Please continue to the next tutorial to find out more.
