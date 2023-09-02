@@ -51,7 +51,7 @@ TLDR; There are countless ways to problem-solve your way to these methods! Doing
 From this, we can glean the following information:
 - It first loads up the XML
 - It gets the type of the protocol (sys for system, xt for external - we'll talk about this one later)
-- It handles the message according to the type of protocol it is.
+- It handles the message according to the type of protocol it is
 
 If we look at the class, we can see a few other related methods. A protocol can either be in the format of:
 - XML, likely if it's a system protocol, surrounded by '<' and '>'.
@@ -160,8 +160,8 @@ To this:
 
 Much cleaner! Now we can write our protocol.
 
-If this is a system protocol, we need to extend the class by SystemProtocol
-If this is an external protocol (xt), we extend it by ExternalProtocol
+If this is a system protocol, we need to extend the class by SystemProtocol.
+If this is an external protocol (xt), we extend it by ExternalProtocol.
 
 In doing so, we see the class is now underlined in red. If we hover over it, we see it's missing some important methods I've written that are part of the class - similar to the HandleMessage method we saw earlier.
 
@@ -175,7 +175,7 @@ Here, we need to set the ProtocolName - "verChk" - and in Run, we can write the 
 
 What we know we need to reply with, from our analysis of ApiOK/KO:
 - We need to check the version given to us through the protocol
-- Then send a system XML with apiOK/KO based on whether the client's version matches the server's.
+- Then send a system XML with apiOK/KO based on whether the client's version matches the server's
 
 One way we could do this is to always reply with "apiOK", if we know we're only going to use the same version of the client. As XMLs are always used for SYS protocols, using the SendXML method (part of the BaseProtocol class that SysProtocol extends - if you control + click on the class in Visual Studio, you can follow it down to this method.
 
@@ -206,11 +206,11 @@ What does this do?
 - Gets the version from the xmlDoc. XmlDocument is a class as part of the internal C# library. I won't explain how the node query is written, as there are plenty of resources online. For example, https://zetcode.com/csharp/xmldocument/
 - Sends the XML, with the protocol type as apiOK if version equals SmartFoxClient.GetVersion().Replace(..), else; apiKO
 
-Any class you need can be injected into your protocol by
+Any class you need can be injected into your protocol by:
 - Setting the variable to public
 - Adding 'getters' and 'setters' ( {get;set;} )
 
-* Note, The class has to first be added to the "service provider". I recommend looking into dependency injection if you want to learn more. For example, https://discordnet.dev/guides/dependency_injection/basics.html, https://discordnet.dev/guides/dependency_injection/injection.html and https://github.com/FeroxFoxxo/MQReawakened/wiki/Dependency-Injection
+* Note, The class has to first be added to the "service provider". I recommend looking into dependency injection if you want to learn more. For example, https://discordnet.dev/guides/dependency_injection/basics.html, https://discordnet.dev/guides/dependency_injection/injection.html and https://github.com/FeroxFoxxo/MQReawakened/wiki/Dependency-Injection.
 
 This class is injected in Server.Reawakened -> Reawakened.cs in the AddServices method.
 
@@ -222,7 +222,7 @@ Why are we using GetVersion from the class?
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/863e61b0-2616-4483-9482-506a5cc9c67d)
 
-If we see where the majVersion etc. variables from verChk's HandleSocketConnection are used, it's also found in GetVersion()
+If we see where the majVersion etc. variables from verChk's HandleSocketConnection are used, it's also found in GetVersion().
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/c518de47-1a46-4aa0-b328-f16b1b544a97)
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/e3cd72c5-c0ee-4b7d-841a-c97b0a6ee8a7)
