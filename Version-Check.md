@@ -208,7 +208,7 @@ Any class you need can be injected into your protocol by
 - Setting the variable to public
 - Adding 'getters' and 'setters' ( {get;set;} )
 
-* Note, The class has to first be added to the "service provider". I recommend looking into dependency injection if you want to learn more. For example, https://discordnet.dev/guides/dependency_injection/basics.html and https://discordnet.dev/guides/dependency_injection/injection.html
+* Note, The class has to first be added to the "service provider". I recommend looking into dependency injection if you want to learn more. For example, https://discordnet.dev/guides/dependency_injection/basics.html, https://discordnet.dev/guides/dependency_injection/injection.html and https://github.com/FeroxFoxxo/MQReawakened/wiki/Dependency-Injection
 This class is injected in Server.Reawakened -> Reawakened.cs in the AddServices method.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/b1bfa71f-77c3-4142-b3ec-2392ce32fd19)
