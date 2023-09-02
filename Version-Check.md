@@ -91,3 +91,11 @@ From the above image, we can see these are both of type IMessageHandler. If we l
 Let's take a look at the HandleMessage from SysHandler. Here, we can see all the incoming system protocols. These are the most fundamental protocols for the game and are all in this one location. Often, the client will be expecting the same type of protocol to the server that it expects back. Taking a look at the list, what is the most likely protocol it wants received? 
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/d110de68-508f-4fa4-b4b5-93f311690046)
+
+We can guess that, if it's running a version check where - if you've noticed - it contains a version 'v' of 154, it might be checking if the API version matches the game's.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2cd0b784-7b4f-4908-b4a8-6b6aca3f30e0)
+
+This makes sense, given the error message of ApiKO (KO, being the inverse of OK)
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/8261afea-5fd0-420a-be9e-e02dca4c8381)
