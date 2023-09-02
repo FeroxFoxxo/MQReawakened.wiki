@@ -15,4 +15,4 @@
 - [Troubleshooting](https://github.com/FeroxFoxxo/MQReawakened/wiki/Troubleshooting)
 - [Creating An Issue](https://github.com/FeroxFoxxo/MQReawakened/wiki/Creating-An-Issue)
 
-## Project Structure
+## Developer Tutorials
