@@ -123,3 +123,5 @@ Investigating OnConnectionDelegate, we can see it calls code in A2M core. Given 
 If we were to follow this all the way down, it would take us to the next protocol that's sent. We'll see this once we program this response for 'verChk'!
 
 ## Programming verChk
+
+Before we start, I want to preface the information mentioned above as something you'll get used to over time. It is this process of reverse engineering that we'll use to understand this project. Simply, we are: searching for related methods/variables, analyzing them, and following their code down to find what we want. Understanding the specific variables/functions is key, but the basic implementation of this problem-solving will help you get to where you want to go.
