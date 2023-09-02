@@ -125,3 +125,19 @@ If we were to follow this all the way down, it would take us to the next protoco
 ## Programming verChk
 
 Before we start, I want to preface the information mentioned above as something you'll get used to over time. It is this process of reverse engineering that we'll use to understand this project. Simply, we are: searching for related methods/variables, analyzing them, and following their code down to find what we want. Understanding the specific variables/functions is key, but the basic implementation of this problem-solving will help you get to where you want to go.
+
+Now, onto the programming!
+
+To create a response to a protocol, we attach it to a class. Where the class goes depends on which type of protocol it is. For system protocols, this is the "Protocols.System" project, in the "[xml] System" folder.
+
+Right-click this folder -> Add -> New Item -> Class
+
+The class' name follows a specific template, to ensure consistency. This can be seen as follows:
+
+[protocolName] SentProtocolMethod
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/0fe2bafd-8664-4781-ae1b-c704fa60137b)
+
+For instance, based on the verChk's method, we'd call it:
+
+[verChk] HandleSocketConnection
