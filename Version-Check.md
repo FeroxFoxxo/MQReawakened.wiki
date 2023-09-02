@@ -1,3 +1,5 @@
+## Getting Started
+
 So what is the verChk protocol? Let's have a look:
 
 1. Install ILSpy from the following link:
@@ -17,6 +19,8 @@ So, what are these assemblies? Let's have a rundown of the most important:
 - To handle incoming/outgoing game protocols; A2mCore
 - For actually sending/receiving the packets containing the protocols for A2mCore to handle; SmartFoxClient
 - For specialised protocols like portals; Thrift
+
+## Looking into what makes a protocol
 
 If we look into ILSpy, we can see that this protocol, at least for "system" protocols, is sent through SmartFox. We can verify this by looking up "verChk" and switching the mode to "constant" (a string). Feel free to double-click this, and you'll exactly what goes into "building" this protocol:
 
@@ -64,6 +68,8 @@ We can see where these are used by right-clicking, pressing "Analyse", and openi
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/432e80fa-05d2-4afc-8636-99c3ac4d62ac)
 
+## Message Handlers
+
 So, what are these messageHandlers? Let's click on it and take a look.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/eb1e2b18-bf51-4755-bbb4-ef375e4ce59c)
@@ -92,6 +98,8 @@ Let's take a look at the HandleMessage from SysHandler. Here, we can see all the
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/d110de68-508f-4fa4-b4b5-93f311690046)
 
+## The APIOK Protocol
+
 We can guess that, if it's running a version check where - if you've noticed - it contains a version 'v' of 154, it might be checking if the API version matches the game's.
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2cd0b784-7b4f-4908-b4a8-6b6aca3f30e0)
@@ -99,3 +107,19 @@ We can guess that, if it's running a version check where - if you've noticed - i
 This makes sense, given the error message of ApiKO (KO, being the inverse of OK)
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/8261afea-5fd0-420a-be9e-e02dca4c8381)
+
+This is optional, as nothing is done with the XML we sent it, but if we follow DispatchEvent (if we inspect/analyze runInQueueMode it's always false) to _DispatchEvent and search for that "OnConnection", we meet the following code.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/8f02b512-f635-40c1-a58e-76c3470bbc08)
+
+We can further see if we analyze onConnection, it takes us to a delegate. Delegates are used to call code from other assemblies. 
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/4b28704d-49fa-4b3b-90f6-18df86ca5ed0)
+
+Investigating OnConnectionDelegate, we can see it calls code in A2M core. Given what we know about the assembly, this makes sense.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/a492e3cd-e000-48c1-80ed-d29d97c85674)
+
+If we were to follow this all the way down, it would take us to the next protocol that's sent. We'll see this once we program this response for 'verChk'!
+
+## Programming verChk
