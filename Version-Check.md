@@ -141,3 +141,30 @@ The class' name follows a specific template, to ensure consistency. This can be 
 For instance, based on the verChk's method, we'd call it:
 
 [verChk] HandleSocketConnection
+
+We then format the class as follows to clean it up. We:
+
+1. Change the file's name to what we set SentProtocolMethod to
+2. Set the class to public
+3. Remove unnecessary imports
+
+As such, it goes from this:
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/907d1e8e-523d-4823-b2f6-fd1c97d90eb3)
+
+To this:
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/5283b90f-8ba5-497c-aece-3de601632f63)
+
+Much cleaner! Now we can write our protocol.
+
+If this is a system protocol, we need to extend the class by SystemProtocol
+If this is an external protocol (xt), we extend it by ExternalProtocol
+
+In doing so, we see the class is now underlined in red. If we hover over it, we see it's missing some important methods I've written that are part of the class - similar to the HandleMessage method we saw earlier.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/c233c9ad-a362-459e-8a02-f2f07783ab03)
+
+We can press the lightbulb icon and "Implement abstract class" to add what's missing.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/7d759a11-95c1-497b-9636-1be2d4cb3f38)
