@@ -7,6 +7,8 @@
 - You should try to attempt implementing a protocol first. If you run into issue with it, consult the information found in these pages!
 - If none are avaliable, or you want to see how it's implemented in the main server, please head into the 'main' branch of the repository and look for the code to the protocol you're intending to implement.
 
+Apart from that, you can consult the sidebar to the right for all the currently written guides.
+
 If you ever run into any issues, or you want me to explain how you'd go about implementing a protocol not yet explained, please message me!
 - My email is feroxfoxxo@gmail.com
 
