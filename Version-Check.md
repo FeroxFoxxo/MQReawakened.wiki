@@ -98,7 +98,7 @@ Let's take a look at the HandleMessage from SysHandler. Here, we can see all the
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/d110de68-508f-4fa4-b4b5-93f311690046)
 
-## The APIOK Protocol
+## The ApiOK Protocol
 
 We can guess that, if it's running a version check where - if you've noticed - it contains a version 'v' of 154, it might be checking if the API version matches the game's.
 
