@@ -140,3 +140,5 @@ By doing netState.ToString() - of which, NetState(s) contain all the connecting 
 - The type here is arbitrary, but it allows this one class to handle multiple lists of randomly generated variables.
 
 Again, this is all code that I've written, so please take a poke into these classes to learn more! Don't worry if you are unable to follow that overly complicated explanation, you'll almost never see the need to use this class.
+
+Simply, it generates a random value attached to a provided key, stored in a list identified by an arbitrary class.
