@@ -27,6 +27,8 @@
 #### External Protocols (TO DO):
 
 #### Entities (TO DO):
+- Init Data
+- Sync Events
 
 #### Miscellaneous (TO DO):
 - Console Commands
