@@ -68,7 +68,7 @@ Remember when writing the method for this:
 Note: MQR writes the 'protocol message' inside body tags already. Such, all we need to write is the XML found between the \<body> tags.
 - Stuck? Look at the breakdown above, particularly the format that it uses to get the 'node'.
 
-If you run the game with the code you wrote, you should see a new protocol pop up! This is the 'login' protocol and the subject of the next tutorial!
+If you run the game with the code you wrote, you should see a new protocol pop up. This is the 'login' protocol and the subject of the next tutorial!
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/f1c5a19a-8db2-4cf8-af35-494e946f529b)
 
