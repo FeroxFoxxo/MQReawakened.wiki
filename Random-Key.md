@@ -139,8 +139,8 @@ Please check RandomKeyGenerator's code for more information. If you are using it
 By doing netState.ToString() - of which, NetState(s) contain all the connecting client's information/communication code - we get the IP Address of the connected client. Such, the GetRandomKey method gets/generates a code identified by the client's IP Address (netState.GetString()) in the dictionary identified by the type 'NetState'.
 - The type here is arbitrary, but it allows this one class to handle multiple lists of randomly generated variables.
 
-Again, this is all code that I've written, so please take a poke into these classes to learn more! Don't worry if you are unable to follow that overly complicated explanation, you'll almost never see the need to use this class.
-
 Simply, it generates a random value attached to a provided key, stored in a list identified by an arbitrary class. To get that value, we must know the key and that arbitrary class, which identifies that list of key/values.
 - This means we can have multiple of the same key attached to different randomized values, so long as they're differentiated by this arbitrary class.
 - Will this ever happen? Probably not. If it does, would it have even mattered? I doubt it. Is it still a good idea to do? Absolutely, considering this random value was (seemingly) used in cryptography. Writing it this way now goes a long way in the future, when it's deployed in production, as we are less likely to need to go back, find, and fix bad code, with it being more difficult to make changes live.
+
+Again, this is all code that I've written, so please take a poke into these classes to learn more! Don't worry if you are unable to follow that overly complicated explanation, you'll almost never see the need to use this class.
