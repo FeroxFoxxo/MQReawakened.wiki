@@ -45,12 +45,33 @@ We can see that HandleRandomKey runs on rndK, let's have a look at that method t
 - It adds this 'node', a string, to a table with the ID of 'key'
 - This table is then dispatched to the 'OnRandomKey' method.
 
-Since we know this is the only thing required of HandleRandomKey, we could test it by writing some sample code.
+Since we know this is the only thing required of HandleRandomKey, we could test it by writing some sample code. As we are the only person connecting, we can presume this key doesn't have to be unique. A good start could be to return a bunch of gibberish as the key and see what happens!
+
+## Making the method
 
 Think, to make the class name:
 - What is the protocol name?
 - What is the protocol method that sends this?
 
-Remember to write system protocol classes in the following format: [protocolName] SentProtocolMethod
+Remember to:
+- Write system protocol classes in the following format: [protocolName] SentProtocolMethod
+- Extend it by SystemProtocol
+- Implement all the methods/variables that are auto-filled
 
 Hint: What is 'GetRandomKey'? What is 'rndK'?
+
+Remember when writing the method for this:
+- There is no data sent, so we don't need to use the xmlDoc
+- The SendXml method takes two parameters - the 'protocol name', and the 'protocol message'
+- The XML consists of special characters like '<' and '>' - for whichever randomized key we write, we should avoid the use of these to prevent conflict
+
+Note: MQR writes the 'protocol message' inside body tags already. Such, all we need to write is the XML found between the <body> tags.
+- Stuck? Look at the breakdown above, particularly the format that it uses to get the 'node'.
+
+If you run the game with the code you wrote, you should see a new protocol pop up! This is the 'login' protocol and the subject of the next tutorial!
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/f1c5a19a-8db2-4cf8-af35-494e946f529b)
+
+If you are stuck, here's the code I wrote:
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/6d687468-a22e-4cc2-8740-899a056d1a63)
