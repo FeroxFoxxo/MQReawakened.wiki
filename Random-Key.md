@@ -143,4 +143,4 @@ Again, this is all code that I've written, so please take a poke into these clas
 
 Simply, it generates a random value attached to a provided key, stored in a list identified by an arbitrary class. To get that value, we must know the key and that arbitrary class, which identifies that list of key/values.
 - This means we can have multiple of the same key attached to different randomized values, so long as they're differentiated by this arbitrary class.
-- Will this ever happen? Probably not. Is it still a good idea? Arguably so.
+- Will this ever happen? Probably not. If it does, would it have even mattered? I doubt it. Is it still a good idea to do? Arguably so, considering its key was (seemingly) used in cryptography.
