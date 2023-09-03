@@ -130,7 +130,7 @@ I get you! Perhaps in earlier iterations, this variable is used. So, in the main
 
 RandomKeyGenerator is of type IService, which is automatically injected into the Service Provider via DI (dependency injection). Please check the guide on the side panel for more information.
 
-It is a class I've written, which takes a class to relate the key to, as well as the key itself, and finally generates a random value, which we send to the client. Internally, this works as:
+It is a class I've written, which takes a class to relate the key to, as well as the key itself, and finally generates a random value, which we send to the client. Internally, its data structure looks like:
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/f1d39605-abe2-49f4-b830-573ba924bf68)
 
