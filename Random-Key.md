@@ -138,4 +138,4 @@ Please check RandomKeyGenerator's code for more information. If you are using it
 
 By doing netState.ToString(), of which, NetState(s) contain all the connecting client's information/communication code, we get the IP Address of the connected client. Simply, the GetRandomKey method gets/generates a code identified by the client's IP Address (netState.GetString()) in the dictionary identified by the type 'NetState'. The type here is arbitrary, but it allows this one class to handle multiple lists of randomly generated variables.
 
-Again, this is all code that I've written, so please take a poke into these classes to learn more!
+Again, this is all code that I've written, so please take a poke into these classes to learn more! Don't worry if you are unable to follow that overly complicated explanation, you'll almost never see the need to use this class.
