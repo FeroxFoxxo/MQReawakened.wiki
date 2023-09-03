@@ -24,9 +24,9 @@
 - [rndK](https://github.com/FeroxFoxxo/MQReawakened/wiki/Random-Key)
 - [login (TO DO)](https://github.com/FeroxFoxxo/MQReawakened/wiki/Logging-in)
 
-#### External Protocols:
+#### External Protocols (TO DO):
 
-#### Entities:
+#### Entities (TO DO):
 
 #### Miscellaneous (TO DO):
 - Timers
