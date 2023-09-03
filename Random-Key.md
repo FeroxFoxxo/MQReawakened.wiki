@@ -120,5 +120,20 @@ It doesn't! Nope, seriously. That's it. At the top of the method, it immediately
 
 Why it does this? I don't know. Redundant code, I guess.
 
-You see this a lot in MQ. It's just... *not that well written*. You can even find usernames and passwords for external databases embedded *in the client code*. I am floored there was no major data breach. I can't stress this enough, if you're going into programming, *never do this*. It's dumb. Go search for it in ILSpy, if you don't believe me!
+You see this a lot in MQ. It's just... *not that well written*. You can even find usernames and passwords for external databases embedded *in the client code*. I am floored there was no major data breach. I can't stress this enough, if you're going into programming, *never do this*. It's dumb. Go search for it in ILSpy, if you don't believe me.
 
+However; in the main branch, I implemented this code a bit more functionally.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/1529f9f5-9abb-4fd1-810c-b5fa2fd35d5b)
+
+RandomKeyGenerator is of type IService, which is automatically injected into the Service Provider via DI (dependency injection). Please check the guide on the side panel for more information.
+
+It is a class I've written, which takes a class to relate the key to, as well as the key itself, and finally generates a random value, which we send to the client. Internally, this works as:
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/f1d39605-abe2-49f4-b830-573ba924bf68)
+
+Please check RandomKeyGenerator's code for more information. If you are using it, please set the class to something unique, or you will run into conflicts.
+
+By doing netState.ToString(), of which, NetState(s) contain all the connecting client's information/communication code, we get the IP Address of the connected client. Simply, the GetRandomKey method gets/generates a code identified by the client's IP Address (netState.GetString()) in the dictionary identified by the type 'NetState'. The type here is arbitrary, but it allows this one class to handle multiple lists of randomly generated variables.
+
+Again, this is all code that I've written, so please take a poke into these classes to learn more!
