@@ -22,8 +22,14 @@
 #### System Protocols:
 - [verChk](https://github.com/FeroxFoxxo/MQReawakened/wiki/Version-Check)
 - [rndK](https://github.com/FeroxFoxxo/MQReawakened/wiki/Random-Key)
-- [login (TODO)](https://github.com/FeroxFoxxo/MQReawakened/wiki/Logging-in)
+- [login (TO DO)](https://github.com/FeroxFoxxo/MQReawakened/wiki/Logging-in)
 
 #### External Protocols:
 
 #### Entities:
+
+#### Miscellaneous (TO DO):
+- Timers
+- XMLs
+- Console Commands
+- Web
