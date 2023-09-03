@@ -143,4 +143,4 @@ Simply, it generates a random value attached to a provided key, stored in a list
 - This means we can have multiple of the same key attached to different randomized values, so long as they're differentiated by this arbitrary class.
 - Will this ever happen? Probably not. If it does, would it have even mattered? I doubt it. Is it still a good idea to do? Absolutely, considering this random value was (seemingly) used in cryptography. Writing it this way now goes a long way in the future, when it's deployed in production, as we are less likely to need to go back, find, and fix bad code, with it being more difficult to make changes live.
 
-Again, this class, RandomKeyGenerator, is all code that I've written, so please take a poke into these classes to learn more! Don't worry if you are unable to follow that overly complicated explanation, you'll almost never see the need to use this class.
+Again, this class, RandomKeyGenerator, is all code that I've written, so please take a poke into it to learn more!
