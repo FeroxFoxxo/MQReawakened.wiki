@@ -65,7 +65,7 @@ Remember when writing the method for this:
 - The SendXml method takes two parameters - the 'protocol name', and the 'protocol message'
 - The XML consists of special characters like '<' and '>' - for whichever randomized key we write, we should avoid the use of these to prevent conflict
 
-Note: MQR writes the 'protocol message' inside body tags already. Such, all we need to write is the XML found between the <body> tags.
+Note: MQR writes the 'protocol message' inside body tags already. Such, all we need to write is the XML found between the \<body> tags.
 - Stuck? Look at the breakdown above, particularly the format that it uses to get the 'node'.
 
 If you run the game with the code you wrote, you should see a new protocol pop up! This is the 'login' protocol and the subject of the next tutorial!
