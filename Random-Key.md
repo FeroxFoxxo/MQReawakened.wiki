@@ -75,3 +75,50 @@ If you run the game with the code you wrote, you should see a new protocol pop u
 If you are stuck, here's the code I wrote:
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/6d687468-a22e-4cc2-8740-899a056d1a63)
+
+## Think, is there something we're forgetting?
+
+Well, we don't actually know what this key is used for!
+
+If we follow 'OnRandomKey', which is dispatched by _DispatchEvent in SmartFoxClient (see the previous tutorial for more info on this!), we can see it invokes the delegate 'onRandomKey' with the variable we attach to 'key' - our sent random key!
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/de1099a0-3449-4284-bd3d-9ab43e045b1f)
+
+If we trace 'OnRandomKeyDelegate', as we did prior, we can see that it's initialized by A2m's ConnectionManager in two places
+- The constructor, where the method 'OnSFSRandomKey' is combined
+- 'RemoveEventListeners', where it is removed
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/521ade22-ae23-4bca-97e0-2c34241764bc)
+
+What occurs in this method? Well, we can look for it in this ConnectionManager!
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/91ce0d32-952c-4cfa-ac58-f6f818aa49aa)
+
+As we can glean if it:
+- Receives a random key and
+- The game's state is waiting for the random key
+
+Then it:
+- Sets the '_secretKey' to our random 'key'
+- Runs the code for login
+
+This explains why we're receiving the login protocol after sending the random key!
+
+So, let's see where this '_secretKey' is used by analyzing it:
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/3b441119-548a-46e0-87a1-f584d2801219)
+
+As we can see, it's read in:
+- Our OnSFSRandomKey method previously seen, where it logs the random key.
+- DoLogin, called by OnSFSRandomKey
+
+## So, how does DoLogin use the randomly generated key?
+
+It doesn't! Nope, seriously. That's it. At the top of the method, it immediately sets it to null.
+
+![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/4bb525c1-f205-46bc-8a26-fc24050c1fe9)
+
+Why it does this? I don't know. Redundant code, I guess.
+
+You see this a lot in MQ. It's just... *not that well written*. You can even find usernames and passwords for external databases embedded *in the client code*. I am floored there was no major data breach. I can't stress this enough, if you're going into programming, *never do this*. It's dumb. Go search for it in ILSpy, if you don't believe me!
+
