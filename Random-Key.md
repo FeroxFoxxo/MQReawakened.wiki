@@ -144,3 +144,4 @@ Simply, it generates a random value attached to a provided key, stored in a list
 - Will this ever happen? Probably not. If it does, would it have even mattered? I doubt it. Is it still a good idea to do? Absolutely, considering this random value was (seemingly) used in cryptography. Writing it this way now goes a long way in the future, when it's deployed in production, as we are less likely to need to go back, find, and fix bad code, with it being more difficult to make changes live.
 
 Again, this class, RandomKeyGenerator, is all code that I've written, so please take a poke into it to learn more!
+- Keep in mind this class is almost never used, so don't worry if you didn't understand that blurb.
