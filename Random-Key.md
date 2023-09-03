@@ -142,3 +142,4 @@ By doing netState.ToString() - of which, NetState(s) contain all the connecting 
 Again, this is all code that I've written, so please take a poke into these classes to learn more! Don't worry if you are unable to follow that overly complicated explanation, you'll almost never see the need to use this class.
 
 Simply, it generates a random value attached to a provided key, stored in a list identified by an arbitrary class. To get that value, we must know the key and that arbitrary class, which identifies that list of key/values.
+- This means we can have multiple of the same key attached to different values, so long as they're differentiated by this arbitrary class.
