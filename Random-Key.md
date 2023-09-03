@@ -134,7 +134,7 @@ It is a class I've written, which takes a class to relate the key to, as well as
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/f1d39605-abe2-49f4-b830-573ba924bf68)
 
-Please check RandomKeyGenerator's code for more information. If you are using it, please set the class to something unique, or you will run into conflicts.
+Please check RandomKeyGenerator's code for more information. If you are using it, please set the identifying type/class to something unique, or you will run into conflicts.
 
 By doing netState.ToString() - of which, NetState(s) contain all the connecting client's information/communication code - we get the IP Address of the connected client. Such, the GetRandomKey method gets/generates a code identified by the client's IP Address (netState.GetString()) in the dictionary identified by the type 'NetState'.
 - The type here is arbitrary, but it allows this one class to handle multiple lists of randomly generated variables.
