@@ -122,7 +122,9 @@ Why it does this? I don't know. Redundant code, I guess.
 
 You see this a lot in MQ. It's just... *not that well written*. You can even find usernames and passwords for external databases embedded *in the client code*. I am floored there was no major data breach. I can't stress this enough, if you're going into programming, *never do this*. It's dumb. Go search for it in ILSpy, if you don't believe me.
 
-However; in the main branch, I implemented this code a bit more functionally.
+## Okay, whatever, I still want to write functional code to handle this
+
+I get you! Perhaps in earlier iterations, this variable is used. So, in the main branch, I implemented the following:
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/1529f9f5-9abb-4fd1-810c-b5fa2fd35d5b)
 
