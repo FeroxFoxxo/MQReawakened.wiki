@@ -2,13 +2,13 @@
 
 Make sure you have the following dependencies downloaded:
 
-* Visual Studio 2022 Community [found here](https://visualstudio.microsoft.com/)
+* Visual Studio 2022 Community Preview [found here](https://visualstudio.microsoft.com/vs/preview/#download-preview)
 
     * .NET Desktop Development checked in the Workloads tab.
 
     * ASP.Net and Web Development checked in the Workloads tab.
 
-    * .NET 7.0 Runtime checked in the Individual Components tab.
+    * .NET 8.0 Runtime checked in the Individual Components tab.
 
 * Game & Launcher Executables
 
