@@ -42,7 +42,7 @@ Check to see if you're in the solution by going to the bottom right and clicking
 
 You may get a message saying if you want to install SSL certificates as part of the IIS. If you do, just press yes.
 
-After this, the server will prompt you with the following, where all files shown are in the `MQReawaken\Init\bin\Debug` directory, as this is the default build output:
+After this, the server will prompt you with the following, where all files shown are in the `MQReawakened\Init\bin\Debug` directory, as this is the default build output:
 
 * Whether you want to host a server, or play on one, in which case whether you want to be put into multi-player or single-player mode. Instructions for joining the multiplayer community server are below](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment#setting-up-multiplayer), as with [how to set up your own](https://github.com/FeroxFoxxo/MQReawakened/wiki/Setting-Up-The-Development-Environment#setting-up-to-be-a-server). Else, just press 'y' for playing, and 'n' to use single-player mode in the first prompt.
 
