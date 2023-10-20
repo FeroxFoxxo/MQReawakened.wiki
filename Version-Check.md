@@ -13,7 +13,7 @@ So what is the verChk protocol? Let's have a look:
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/83c3801b-dad3-4425-89a3-b4d784f2b168)
 
-So, what are these assemblies? Let's have a rundown of the most important:
+So, what are the functions of these assemblies? Let's have a rundown of the most important:
 - For the game logic; Assembly-CSharp
 - For the chat code; Crisp.AutoSuggest
 - To handle incoming/outgoing game protocols; A2mCore
