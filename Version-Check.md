@@ -22,11 +22,13 @@ So, what are the functions of these assemblies? Let's have a rundown of the most
 
 ## Looking into what makes a protocol
 
-If we look into ILSpy, we can see that this protocol, at least for "system" protocols, is sent through SmartFox. We can verify this by looking up "verChk" and switching the mode to "constant" (a string). Feel free to double-click this, and you'll exactly what goes into "building" this protocol:
+If we look into ILSpy, we can see that this protocol is handled in the SmartFox assembly (as is common for System protocols) by searching for it, by looking up "verChk" and switching the mode to "constant" (a string). Feel free to double-click this, and you'll exactly what goes into "building" this protocol:
 
 ![image](https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/e89af295-58d3-47f1-939e-d20caeede889)
 
-As we want to respond to this 'verChk' protocol, which we can extrapolate is (likely) related to *checking the version of the game* (based on the majVersion etc variables in the code sending the protocol), what is the client looking to be returned by us to continue executing the game code? (i.e., so it isn't stuck on the loading screen). Well... let's look into look into the code!
+As we want to respond to this 'verChk' protocol, which we can extrapolate is (likely) related to *checking the version of the game* (based on the majVersion etc variables in the code sending the protocol), what is the client looking to be returned by us to continue executing the game code? (i.e., so it isn't stuck on the loading screen).
+
+Well... let's continue further!
 
 First, how would the client process the protocol? Using the information we know about the assemblies, let's think about how these might work together to handle incoming data:
 1. SmartFoxClient receives the protocol from the server and processes it, finding the name and type of the protocol
