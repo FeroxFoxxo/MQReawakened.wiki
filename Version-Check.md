@@ -18,7 +18,7 @@ So, what are the functions of these assemblies? Let's have a rundown of the most
 - For the chat code; Crisp.AutoSuggest
 - To handle incoming/outgoing game protocols; A2mCore
 - For handing the socket connection that A2mCore relies on, as well as system protocols; SmartFoxClient
-- For specialised protocols like portals; Thrift
+- For some specialised protocols like portals; Thrift
 
 ## Looking into what makes a protocol
 
