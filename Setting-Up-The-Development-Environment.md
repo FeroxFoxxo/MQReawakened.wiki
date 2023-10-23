@@ -10,9 +10,7 @@ Make sure you have the following dependencies downloaded:
 
     * .NET 8.0 Runtime checked in the Individual Components tab.
     
-If you are using Linux, VSCode can be installed as an alternative
-
-    * You can find instructions on how to install .NET for Linux [here](https://github.com/dotnet/core/blob/main/release-notes/8.0/install-linux.md)
+If you are using Linux, VSCode can be installed as an alternative. You can find instructions on how to install .NET for Linux [here](https://github.com/dotnet/core/blob/main/release-notes/8.0/install-linux.md)
 
 * Game & Launcher Executables
 
