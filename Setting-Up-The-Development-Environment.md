@@ -9,6 +9,10 @@ Make sure you have the following dependencies downloaded:
     * ASP.Net and Web Development checked in the Workloads tab.
 
     * .NET 8.0 Runtime checked in the Individual Components tab.
+    
+If you are using Linux, VSCode can be installed as an alternative
+
+    * You can find instructions on how to install it [here](https://github.com/dotnet/core/blob/main/release-notes/8.0/install-linux.md)
 
 * Game & Launcher Executables
 
