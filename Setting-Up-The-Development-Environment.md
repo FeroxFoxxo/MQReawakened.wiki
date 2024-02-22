@@ -144,7 +144,7 @@ If you want to add compatibility for people to access and play on your server vi
 
 You can also set the default web player to use via the /Config/WebPlayer.json file!
 
-You can find versions of the web player by going to the web archive and filtering by *.unity3d.
+You can find versions of the web player by going to the web archive and filtering by `*.unity3d`.
 
 ## Fixing the original game (OPTIONAL)
 
