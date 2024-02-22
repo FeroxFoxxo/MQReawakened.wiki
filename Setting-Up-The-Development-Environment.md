@@ -168,6 +168,6 @@ Use [DNSpy](https://github.com/dnSpy/dnSpy), as shown above, to replace the foll
 
 ![image](https://user-images.githubusercontent.com/51069105/217656002-f1d7f8e4-8ddb-4a0b-8c04-2ff7080b2714.png)
 
-You may also want to rewrite the following to return true in the UnityEngine class, by removing 'extern' and setting it to equal '=> true;'.
+You may also want to rewrite the following to return true in the UnityEngine class, by removing 'extern' and setting it to equal `=> true;`.
 
 <img width="228" alt="image" src="https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/65101abc-8807-4eff-8e14-87f7f68fe5e6">
