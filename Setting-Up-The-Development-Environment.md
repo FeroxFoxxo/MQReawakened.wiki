@@ -136,7 +136,17 @@ On load of **any** new asset, you will run into the client requesting these from
 
 ![image](https://user-images.githubusercontent.com/51069105/217653001-659cdd96-79b1-455f-a939-d249d86992b8.png)
 
+## Adding compatibility for the MQClient (WebPlayer version)
+
+If you want to add compatibility for people to access and play on your server via the MQClient application [found here](https://github.com/FeroxFoxxo/MQClient), please place any MQServer.unity3d file into the WebPlayers directory found once building the application.
+
+<img width="613" alt="image" src="https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2e804ddb-4952-4677-bbf3-40318d70ce69">
+
+You can also set the default webplayer to use via the /Config/WebPlayer.json file!
+
 ## Fixing the original game (OPTIONAL)
+
+### Note, depending on where you get your client from, it may come pre-patched. If you are using the original MQ client, it won't be, so feel free to follow these steps!
 
 ### Setting up advanced logging
 
