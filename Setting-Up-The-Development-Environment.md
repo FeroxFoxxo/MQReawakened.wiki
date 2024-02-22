@@ -142,7 +142,9 @@ If you want to add compatibility for people to access and play on your server vi
 
 <img width="613" alt="image" src="https://github.com/FeroxFoxxo/MQReawakened/assets/51069105/2e804ddb-4952-4677-bbf3-40318d70ce69">
 
-You can also set the default webplayer to use via the /Config/WebPlayer.json file!
+You can also set the default web player to use via the /Config/WebPlayer.json file!
+
+You can find versions of the web player by going to the web archive and filtering by *.unity3d.
 
 ## Fixing the original game (OPTIONAL)
 
